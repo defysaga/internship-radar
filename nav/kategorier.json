@@ -1,0 +1,5656 @@
+{
+ "Helse og sosial / Sykepleier": {
+  "n": 1195,
+  "omrade": {
+   "Helse og omsorg": 1184,
+   "Kontor, HR og administrasjon": 4,
+   "Økonomi og finans": 2,
+   "IT og utvikling": 2,
+   "Ingeniør og teknikk": 1,
+   "Markedsføring og kommunikasjon": 2
+  },
+  "eks": [
+   "Lyst på spennende jobb som sykepleier?",
+   "Vil du gjøre en forskjell i noens hverdag? Bli tilkallingsvi",
+   "Tilkallingsvikarer"
+  ]
+ },
+ "Sykepleiere": {
+  "n": 816,
+  "omrade": {
+   "Helse og omsorg": 809,
+   "Kontor, HR og administrasjon": 2,
+   "Økonomi og finans": 2,
+   "IT og utvikling": 1,
+   "Markedsføring og kommunikasjon": 2
+  },
+  "eks": [
+   "Lyst på spennende jobb som sykepleier?",
+   "Tilkallingsvikarer",
+   "Tilkallingsvikarer til hjemmetjenestene"
+  ]
+ },
+ "Helse og sosial / Helsefagarbeider": {
+  "n": 727,
+  "omrade": {
+   "Helse og omsorg": 722,
+   "Økonomi og finans": 1,
+   "Kontor, HR og administrasjon": 4
+  },
+  "eks": [
+   "Vil du gjøre en forskjell i noens hverdag? Bli tilkallingsvi",
+   "Tilkallingsvikarer",
+   "Helgestillingar hos Fusa bu- og behandlingssenter"
+  ]
+ },
+ "Salg og service / Salg, butikk- og varehandel": {
+  "n": 710,
+  "omrade": {
+   "Service, mat og reiseliv": 14,
+   "Salg og kundeservice": 625,
+   "Økonomi og finans": 11,
+   "Markedsføring og kommunikasjon": 9,
+   "Kontor, HR og administrasjon": 15,
+   "Håndverk, bygg og industri": 4,
+   "Digitalisering og produkt": 10,
+   "Konsulent og rådgivning": 2,
+   "IT og utvikling": 9,
+   "Helse og omsorg": 2,
+   "Design, kultur og media": 4,
+   "Natur og miljø": 2,
+   "Ingeniør og teknikk": 1,
+   "Data og analyse": 1,
+   "Jus": 1
+  },
+  "eks": [
+   "Vi søker deg som har fylt 18 år.",
+   "Åpen søknad - McDonald's Nadderud",
+   "Er du salgslederen som kan utvikle mennesker, bygge struktur"
+  ]
+ },
+ "Helsefagarbeidere": {
+  "n": 564,
+  "omrade": {
+   "Helse og omsorg": 563,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Vil du gjøre en forskjell i noens hverdag? Bli tilkallingsvi",
+   "Helgestillingar hos Fusa bu- og behandlingssenter",
+   "Vil du gjere en forskjell? Bli helsefagarbeidar hos oss!"
+  ]
+ },
+ "Utdanning / Barnehage- og skolefritidsassistenter": {
+  "n": 518,
+  "omrade": {
+   "Undervisning og barnehage": 463,
+   "Helse og omsorg": 42,
+   "Økonomi og finans": 8,
+   "Design, kultur og media": 2,
+   "Service, mat og reiseliv": 2,
+   "Jus": 1
+  },
+  "eks": [
+   "Ringevikarar - Grasdal skule",
+   "Vikarpool for SFO og andre ansatte i skole, skoleåret 2026-2",
+   "Tilkallingsvikarer til skolene i Sør-Aurdal kommune 2026/202"
+  ]
+ },
+ "Barnehage- og skolefritidsassistenter mv.": {
+  "n": 496,
+  "omrade": {
+   "Undervisning og barnehage": 456,
+   "Helse og omsorg": 28,
+   "Økonomi og finans": 8,
+   "Design, kultur og media": 1,
+   "Service, mat og reiseliv": 2,
+   "Jus": 1
+  },
+  "eks": [
+   "Ringevikarar - Grasdal skule",
+   "Vikarpool for SFO og andre ansatte i skole, skoleåret 2026-2",
+   "Støttekontakt"
+  ]
+ },
+ "Helse og sosial / Andre helseyrker": {
+  "n": 439,
+  "omrade": {
+   "Helse og omsorg": 434,
+   "Kontor, HR og administrasjon": 5
+  },
+  "eks": [
+   "Tilkallingsvikarer",
+   "Helgestillingar hos Fusa bu- og behandlingssenter",
+   "Tilkallingsvikarer"
+  ]
+ },
+ "Butikkmedarbeidere": {
+  "n": 419,
+  "omrade": {
+   "Service, mat og reiseliv": 1,
+   "Salg og kundeservice": 403,
+   "Håndverk, bygg og industri": 2,
+   "Kontor, HR og administrasjon": 5,
+   "Helse og omsorg": 2,
+   "Design, kultur og media": 2,
+   "Ingeniør og teknikk": 1,
+   "Data og analyse": 1,
+   "IT og utvikling": 1,
+   "Natur og miljø": 1
+  },
+  "eks": [
+   "Vi søker deg som har fylt 18 år.",
+   "Butikkseljar i 40% fast stilling",
+   "Butikkmedarbeider 16%"
+  ]
+ },
+ "Helse og sosial / Vernepleier": {
+  "n": 404,
+  "omrade": {
+   "Helse og omsorg": 401,
+   "Økonomi og finans": 1,
+   "IT og utvikling": 2
+  },
+  "eks": [
+   "Vil du gjøre en forskjell i noens hverdag? Bli tilkallingsvi",
+   "Tilkallingsvikarar Aktivisering og meistring",
+   "Spennende stillinger i Kompetansepool"
+  ]
+ },
+ "Helse og sosial / Hjemmehjelper og personlig assistent": {
+  "n": 349,
+  "omrade": {
+   "Helse og omsorg": 345,
+   "Kontor, HR og administrasjon": 1,
+   "Markedsføring og kommunikasjon": 3
+  },
+  "eks": [
+   "Gi familier et pusterom, bli avlaster i eget hjem",
+   "En jobb for deg som liker både mennesker og praktiske oppgav",
+   "Tilkallingsvikarar/helgestillingar ved heimeteneste og rehab"
+  ]
+ },
+ "Kontor og økonomi / Kontor, forvaltning og saksbehandling": {
+  "n": 336,
+  "omrade": {
+   "Helse og omsorg": 20,
+   "Kontor, HR og administrasjon": 261,
+   "Ingeniør og teknikk": 8,
+   "Markedsføring og kommunikasjon": 5,
+   "IT og utvikling": 15,
+   "Økonomi og finans": 16,
+   "Jus": 7,
+   "Digitalisering og produkt": 1,
+   "Data og analyse": 3
+  },
+  "eks": [
+   "Tilkallingsvikarer - helse og omsorgstjenester - fagarbeider",
+   "Bli kundemottaker hos Sommerseth AS i Narvik",
+   "Medarbeider bookingteam – fleksibel deltidsjobb"
+  ]
+ },
+ "Helse og sosial / Lege": {
+  "n": 334,
+  "omrade": {
+   "Helse og omsorg": 328,
+   "Kontor, HR og administrasjon": 1,
+   "Ingeniør og teknikk": 2,
+   "Økonomi og finans": 3
+  },
+  "eks": [
+   "Vi søker deg til legejobb i Trøndelag!",
+   "Vikar Velferd 2026",
+   "Lege i kommunal stilling"
+  ]
+ },
+ "Hjemmehjelper": {
+  "n": 331,
+  "omrade": {
+   "Helse og omsorg": 328,
+   "Markedsføring og kommunikasjon": 3
+  },
+  "eks": [
+   "Gi familier et pusterom, bli avlaster i eget hjem",
+   "En jobb for deg som liker både mennesker og praktiske oppgav",
+   "Superhelt søkes til aktiv 10 åring (dag, kveld, natt, helg 0"
+  ]
+ },
+ "Helse og sosial / Miljøarbeidere": {
+  "n": 307,
+  "omrade": {
+   "Helse og omsorg": 306,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Student/ rekrutteringsstillinger/ helgestillinger innen hels",
+   "Miljøarbeider - Tilkalling",
+   "Tilkallingsvikar ved Tilrettelagte tjenester i bofellesskap "
+  ]
+ },
+ "Andre pleiemedarbeidere": {
+  "n": 290,
+  "omrade": {
+   "Helse og omsorg": 288,
+   "Kontor, HR og administrasjon": 2
+  },
+  "eks": [
+   "Tilkallingsvikarer",
+   "Helse og omsorg- helgevakt og tilkallingsvikarar",
+   "Sigdalsheimen søker etter"
+  ]
+ },
+ "Utdanning / Grunnskole": {
+  "n": 247,
+  "omrade": {
+   "Undervisning og barnehage": 234,
+   "Helse og omsorg": 6,
+   "Service, mat og reiseliv": 1,
+   "IT og utvikling": 3,
+   "Markedsføring og kommunikasjon": 1,
+   "Kontor, HR og administrasjon": 1,
+   "Design, kultur og media": 1
+  },
+  "eks": [
+   "Tilkallingsvikarer i Steinkjerskolene skoleåret 2026/2027",
+   "Vikarpool for SFO og andre ansatte i skole, skoleåret 2026-2",
+   "Ringevikarar - Alversund skule"
+  ]
+ },
+ "Miljøarbeidere innen sosiale fagfelt": {
+  "n": 246,
+  "omrade": {
+   "Helse og omsorg": 245,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Student/ rekrutteringsstillinger/ helgestillinger innen hels",
+   "Miljøarbeider - Tilkalling",
+   "Tilkallingsvikar ved Tilrettelagte tjenester i bofellesskap "
+  ]
+ },
+ "Salg og service / Renholdere og renovasjon": {
+  "n": 243,
+  "omrade": {
+   "Service, mat og reiseliv": 226,
+   "Håndverk, bygg og industri": 2,
+   "Markedsføring og kommunikasjon": 1,
+   "Helse og omsorg": 7,
+   "Salg og kundeservice": 1,
+   "Kontor, HR og administrasjon": 1,
+   "Økonomi og finans": 4,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Vi søker tilkallingsvikarer til renholdsavdelingen",
+   "Tilkallingsvikar renholder",
+   "Lastebilsjåfører søkes til oppdrag med slamsuger"
+  ]
+ },
+ "Allmennpraktiserende leger": {
+  "n": 241,
+  "omrade": {
+   "Helse og omsorg": 237,
+   "Kontor, HR og administrasjon": 1,
+   "Økonomi og finans": 3
+  },
+  "eks": [
+   "Vi søker deg til legejobb i Trøndelag!",
+   "Lege i kommunal stilling",
+   "Fastlege i Farsund – vederlagsfri hjemmel i nytt kommunalt l"
+  ]
+ },
+ "Vernepleiere": {
+  "n": 241,
+  "omrade": {
+   "Helse og omsorg": 239,
+   "IT og utvikling": 2
+  },
+  "eks": [
+   "Tilkallingsvikar, boligtjenesten for funksjonshemmede",
+   "Tilkallingsvikarer - helse og omsorgstjenester - vernepleier",
+   "Sykepleier, vernepleier eller helsefagarbeider, og nysgjerri"
+  ]
+ },
+ "Utdanning / Barnehagelærer": {
+  "n": 232,
+  "omrade": {
+   "Undervisning og barnehage": 231,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Tilkallingsvikar som barnehagelærar i barnehage, barnehageår",
+   "Vikarer i barnehagene",
+   "Er du barnehagelærer og ønsker å være tilkallingsvikar?"
+  ]
+ },
+ "Førskolelærere": {
+  "n": 230,
+  "omrade": {
+   "Undervisning og barnehage": 230
+  },
+  "eks": [
+   "Tilkallingsvikar som barnehagelærar i barnehage, barnehageår",
+   "Vikarer i barnehagene",
+   "Er du barnehagelærer og ønsker å være tilkallingsvikar?"
+  ]
+ },
+ "IT / Utvikling": {
+  "n": 220,
+  "omrade": {
+   "IT og utvikling": 158,
+   "Ingeniør og teknikk": 15,
+   "Markedsføring og kommunikasjon": 9,
+   "Helse og omsorg": 3,
+   "Data og analyse": 16,
+   "Digitalisering og produkt": 11,
+   "Kontor, HR og administrasjon": 1,
+   "Økonomi og finans": 3,
+   "Håndverk, bygg og industri": 3,
+   "Jus": 1
+  },
+  "eks": [
+   "Bli en del av vårt ingeniørnettverk innen automasjon/softwar",
+   "Trainee i Alcoa",
+   "Growth Manager - Energy Simulation"
+  ]
+ },
+ "Utdanning / Universitet og høyskole": {
+  "n": 216,
+  "omrade": {
+   "Undervisning og barnehage": 189,
+   "Økonomi og finans": 9,
+   "Markedsføring og kommunikasjon": 2,
+   "Design, kultur og media": 1,
+   "Helse og omsorg": 3,
+   "Konsulent og rådgivning": 1,
+   "Jus": 1,
+   "Kontor, HR og administrasjon": 1,
+   "IT og utvikling": 4,
+   "Natur og miljø": 1,
+   "Ingeniør og teknikk": 2,
+   "Digitalisering og produkt": 1,
+   "Logistikk og transport": 1
+  },
+  "eks": [
+   "Universitetslektor/førstelektor i spesialpedagogikk",
+   "Doktorgradsstipendiat i drama/teater ved Fakultet for kunstf",
+   "Doktorgradsstipendiat i musikkpedagogikk ved Fakultet for ku"
+  ]
+ },
+ "Universitets- og høyskolelektorer/-lærere": {
+  "n": 215,
+  "omrade": {
+   "Undervisning og barnehage": 189,
+   "Økonomi og finans": 9,
+   "Markedsføring og kommunikasjon": 2,
+   "Design, kultur og media": 1,
+   "Helse og omsorg": 3,
+   "Konsulent og rådgivning": 1,
+   "Jus": 1,
+   "Kontor, HR og administrasjon": 1,
+   "IT og utvikling": 3,
+   "Natur og miljø": 1,
+   "Ingeniør og teknikk": 2,
+   "Digitalisering og produkt": 1,
+   "Logistikk og transport": 1
+  },
+  "eks": [
+   "Universitetslektor/førstelektor i spesialpedagogikk",
+   "Doktorgradsstipendiat i drama/teater ved Fakultet for kunstf",
+   "Doktorgradsstipendiat i musikkpedagogikk ved Fakultet for ku"
+  ]
+ },
+ "Håndverkere / Elektriker/elektro": {
+  "n": 171,
+  "omrade": {
+   "Markedsføring og kommunikasjon": 4,
+   "Håndverk, bygg og industri": 151,
+   "Ingeniør og teknikk": 14,
+   "IT og utvikling": 1,
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "Har du fagbrev som elektriker, og har lyst til å prøve deg i",
+   "Faglig ansvarlig – for deg som fortsatt ønsker å være elektr",
+   "Bli med på et av Norges største offshoreprosjekter"
+  ]
+ },
+ "Bygg og anlegg / Andre ingeniører": {
+  "n": 166,
+  "omrade": {
+   "Ingeniør og teknikk": 160,
+   "Data og analyse": 1,
+   "IT og utvikling": 4,
+   "Markedsføring og kommunikasjon": 1
+  },
+  "eks": [
+   "Trainee i Alcoa",
+   "VI SØKER SERVICETEKNIKERE / LANDBRUKSMEKANIKERE",
+   "Hardware Reliability Manager"
+  ]
+ },
+ "Renholdere i bedrifter": {
+  "n": 163,
+  "omrade": {
+   "Service, mat og reiseliv": 159,
+   "Markedsføring og kommunikasjon": 1,
+   "Økonomi og finans": 3
+  },
+  "eks": [
+   "Tilkallingsvikar renholder",
+   "Intern renholder Nordseter, fleksibel extrajobb",
+   "Renholder / tilkallingsvikar – Otta og nærområdet"
+  ]
+ },
+ "Grunnskolelærere": {
+  "n": 153,
+  "omrade": {
+   "Undervisning og barnehage": 151,
+   "Service, mat og reiseliv": 1,
+   "Markedsføring og kommunikasjon": 1
+  },
+  "eks": [
+   "Tilkallingsvikarer i Steinkjerskolene skoleåret 2026/2027",
+   "Ringevikarar - Alversund skule",
+   "Tilkallingsvikarer - grunnskolelærer"
+  ]
+ },
+ "Høyere saksbehandlere i offentlig og privat virksomhet": {
+  "n": 149,
+  "omrade": {
+   "Kontor, HR og administrasjon": 103,
+   "IT og utvikling": 11,
+   "Økonomi og finans": 11,
+   "Jus": 5,
+   "Helse og omsorg": 9,
+   "Ingeniør og teknikk": 6,
+   "Digitalisering og produkt": 1,
+   "Data og analyse": 3
+  },
+  "eks": [
+   "Studentmedarbeidere (konsulent) – Studieavdelingen",
+   "Klubbkoordinator - 50% stilling",
+   "Vil du jobbe i skjæringspunktet mellom pensjonsfag, analyse "
+  ]
+ },
+ "Spesialsykepleiere": {
+  "n": 145,
+  "omrade": {
+   "Helse og omsorg": 144,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Tilkallingsvikarar ved legesenter og legevakt! Sjukepleiarar",
+   "Intensivsykepleiere - faste stillinger",
+   "Spesialsykepleier? Bli en del av vårt team i Tromsø."
+  ]
+ },
+ "Reiseliv og mat / Reiseliv, hotell og overnatting": {
+  "n": 138,
+  "omrade": {
+   "Service, mat og reiseliv": 122,
+   "Kontor, HR og administrasjon": 2,
+   "Helse og omsorg": 10,
+   "IT og utvikling": 1,
+   "Markedsføring og kommunikasjon": 1,
+   "Økonomi og finans": 1,
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Vi søker deg som har fylt 18 år.",
+   "Vi søker kjøkkenassistenter, tilkallingsvikarer",
+   "Veikro søker nytt teammedlem"
+  ]
+ },
+ "Reiseliv og mat / Kokk": {
+  "n": 123,
+  "omrade": {
+   "Service, mat og reiseliv": 123
+  },
+  "eks": [
+   "ANNO SØKER Dyktig Pizzaiolo",
+   "Experienced Cooks Wanted | Full-Time Positions | Marani Oslo",
+   "Ernæringskokk"
+  ]
+ },
+ "Kontor og økonomi / Ledelse, administrasjon og rådgivning": {
+  "n": 123,
+  "omrade": {
+   "Håndverk, bygg og industri": 4,
+   "Konsulent og rådgivning": 86,
+   "IT og utvikling": 6,
+   "Markedsføring og kommunikasjon": 3,
+   "Ingeniør og teknikk": 9,
+   "Økonomi og finans": 3,
+   "Helse og omsorg": 3,
+   "Digitalisering og produkt": 5,
+   "Kontor, HR og administrasjon": 2,
+   "Data og analyse": 1,
+   "Jus": 1
+  },
+  "eks": [
+   "Skilled Plate Workers (Platers) – Long-Term Projects in Norw",
+   "Vil du være med på reisen mot en mer bærekraftig byggenæring",
+   "Summer Internship 2027 - bruk kunnskapen din til å løse utfo"
+  ]
+ },
+ "Transport og lager / Logistikk, lagerarbeid og innkjøp": {
+  "n": 116,
+  "omrade": {
+   "Logistikk og transport": 94,
+   "Service, mat og reiseliv": 3,
+   "Økonomi og finans": 2,
+   "Kontor, HR og administrasjon": 3,
+   "Helse og omsorg": 3,
+   "Sikkerhet og beredskap": 3,
+   "Ingeniør og teknikk": 2,
+   "Håndverk, bygg og industri": 4,
+   "IT og utvikling": 1,
+   "Salg og kundeservice": 1
+  },
+  "eks": [
+   "Tilkallingsvikarar i grunnskule og vaksenopplæring",
+   "Production Operators",
+   "Liker du fysisk aktivitet og ønsker en fleksibel deltidsstil"
+  ]
+ },
+ "Kokker": {
+  "n": 115,
+  "omrade": {
+   "Service, mat og reiseliv": 115
+  },
+  "eks": [
+   "ANNO SØKER Dyktig Pizzaiolo",
+   "Experienced Cooks Wanted | Full-Time Positions | Marani Oslo",
+   "Ernæringskokk"
+  ]
+ },
+ "Håndverkere / Mekaniker": {
+  "n": 112,
+  "omrade": {
+   "Håndverk, bygg og industri": 109,
+   "Ingeniør og teknikk": 2,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Bilmekaniker",
+   "Bilmekaniker hos merkeforhandler Ford, Subaru og BYD",
+   "Bilmekaniker med fagbrev søkes – Berghagan Bil på Langhus"
+  ]
+ },
+ "Industri og produksjon / Maskinteknikk og mekanikk": {
+  "n": 110,
+  "omrade": {
+   "Ingeniør og teknikk": 79,
+   "Håndverk, bygg og industri": 29,
+   "IT og utvikling": 2
+  },
+  "eks": [
+   "Vil du være med å utvikle teknologi som driver den grønne om",
+   "Trainee i MOMEK",
+   "VI SØKER SERVICETEKNIKERE / LANDBRUKSMEKANIKERE"
+  ]
+ },
+ "Helse og sosial / Helsesekretær": {
+  "n": 108,
+  "omrade": {
+   "Kontor, HR og administrasjon": 91,
+   "Helse og omsorg": 13,
+   "Ingeniør og teknikk": 3,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Helsesekretær ved Sentrum Legekontor",
+   "Helsesekretær/sykepleier, tilkallingsvikarer ved legesentere",
+   "Helsesekretær i 100 % stilling hos Fastlegene Colosseum på M"
+  ]
+ },
+ "Industri og produksjon / Elektro/elektronikk": {
+  "n": 106,
+  "omrade": {
+   "Ingeniør og teknikk": 70,
+   "IT og utvikling": 20,
+   "Håndverk, bygg og industri": 11,
+   "Helse og omsorg": 1,
+   "Markedsføring og kommunikasjon": 3,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "Vil du være med å utvikle teknologi som driver den grønne om",
+   "Bli en del av vårt ingeniørnettverk innen automasjon/softwar",
+   "Ingeniør innen Automasjon søkes til lærerstilling"
+  ]
+ },
+ "Transport og lager / Tog-, sporvogn- og vegtrafikk": {
+  "n": 105,
+  "omrade": {
+   "Logistikk og transport": 95,
+   "Service, mat og reiseliv": 5,
+   "Håndverk, bygg og industri": 2,
+   "Økonomi og finans": 1,
+   "Markedsføring og kommunikasjon": 2
+  },
+  "eks": [
+   "Taxi Driver - Klasse B førerkort - Oslo",
+   "Har du en drøm om å kjøre buss, men mangler førerkort kl. D?",
+   "Lastebilsjåfører søkes til oppdrag med slamsuger"
+  ]
+ },
+ "Kontor og økonomi / Personal, arbeidsmiljø og rekruttering": {
+  "n": 103,
+  "omrade": {
+   "Kontor, HR og administrasjon": 79,
+   "Økonomi og finans": 3,
+   "Konsulent og rådgivning": 2,
+   "Helse og omsorg": 2,
+   "Markedsføring og kommunikasjon": 4,
+   "IT og utvikling": 8,
+   "Ingeniør og teknikk": 2,
+   "Jus": 1,
+   "Digitalisering og produkt": 2
+  },
+  "eks": [
+   "Rekrutteringskonsulent",
+   "Vil du ha en meningsfull jobb hvor du virkelig kan gjøre en ",
+   "Ønskjer du å skaffa deg spanande og meiningsfull jobb på hel"
+  ]
+ },
+ "Helse og sosial / Rådgivere innen sosiale fagfelt": {
+  "n": 102,
+  "omrade": {
+   "Helse og omsorg": 101,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Ungdomsarbeidar 20-30% i kristent arbeid på Lye Forsamlingsh",
+   "Ungdomsarbeider",
+   "Miljøterapeuter med erfaring fra barnevernsinstitusjon"
+  ]
+ },
+ "Reiseliv og mat / Restaurant": {
+  "n": 101,
+  "omrade": {
+   "Service, mat og reiseliv": 97,
+   "Økonomi og finans": 1,
+   "Kontor, HR og administrasjon": 1,
+   "Konsulent og rådgivning": 1,
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "servitør",
+   "Dyktige servitører søkes på Restauranthuset Malin i Sogndal ",
+   "Servitør søkes til O'Learys Hemsedal"
+  ]
+ },
+ "Systemanalytikere/-arkitekter": {
+  "n": 100,
+  "omrade": {
+   "IT og utvikling": 69,
+   "Ingeniør og teknikk": 3,
+   "Data og analyse": 13,
+   "Digitalisering og produkt": 9,
+   "Markedsføring og kommunikasjon": 1,
+   "Økonomi og finans": 2,
+   "Håndverk, bygg og industri": 1,
+   "Helse og omsorg": 1,
+   "Jus": 1
+  },
+  "eks": [
+   "Trainee i Brønnøysundregistrene",
+   "IT & Infrastructure Engineer",
+   "Trainee i Vefsn kommune"
+  ]
+ },
+ "Håndverkere / Øvrige håndverksyrker": {
+  "n": 99,
+  "omrade": {
+   "Håndverk, bygg og industri": 95,
+   "Ingeniør og teknikk": 2,
+   "Helse og omsorg": 2
+  },
+  "eks": [
+   "Stavangers råeste utsikt? Takbytte søker taktekkere!",
+   "Branntekniker",
+   "Skilled Industrial Pipefitters – Long-Term Projects in Norwa"
+  ]
+ },
+ "Bilmekanikere": {
+  "n": 99,
+  "omrade": {
+   "Håndverk, bygg og industri": 97,
+   "Økonomi og finans": 1,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Bilmekaniker",
+   "Bilmekaniker hos merkeforhandler Ford, Subaru og BYD",
+   "Bilmekaniker med fagbrev søkes – Berghagan Bil på Langhus"
+  ]
+ },
+ "Andre ingeniører": {
+  "n": 97,
+  "omrade": {
+   "Ingeniør og teknikk": 94,
+   "Data og analyse": 1,
+   "IT og utvikling": 2
+  },
+  "eks": [
+   "VI SØKER SERVICETEKNIKERE / LANDBRUKSMEKANIKERE",
+   "Vaktmester / Driftstekniker - Stor-Oslo",
+   "Våler kommune søker driftsteknikere til vikarpool innen FDV"
+  ]
+ },
+ "Helsesekretærer": {
+  "n": 95,
+  "omrade": {
+   "Kontor, HR og administrasjon": 87,
+   "Ingeniør og teknikk": 1,
+   "Helse og omsorg": 6,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Helsesekretær ved Sentrum Legekontor",
+   "Helsesekretær/sykepleier, tilkallingsvikarer ved legesentere",
+   "Helsesekretær i 100 % stilling hos Fastlegene Colosseum på M"
+  ]
+ },
+ "Kontor og økonomi / Økonomi, statistikk og regnskap": {
+  "n": 94,
+  "omrade": {
+   "Økonomi og finans": 86,
+   "IT og utvikling": 2,
+   "Digitalisering og produkt": 2,
+   "Ingeniør og teknikk": 2,
+   "Data og analyse": 1,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Bli med og regn hjem fremtidens prosjekter",
+   "Økonomimedarbeider / regnskapsfører – nyutdannet eller erfar",
+   "Trainee i NAV Økonomi Stønad"
+  ]
+ },
+ "Utdanning / Videregående skole": {
+  "n": 94,
+  "omrade": {
+   "Undervisning og barnehage": 82,
+   "Ingeniør og teknikk": 2,
+   "Service, mat og reiseliv": 1,
+   "Design, kultur og media": 1,
+   "Håndverk, bygg og industri": 1,
+   "Helse og omsorg": 1,
+   "IT og utvikling": 2,
+   "Logistikk og transport": 1,
+   "Økonomi og finans": 1,
+   "Natur og miljø": 1,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Tilkallingsvikarer skoleåret 2026/2027",
+   "Ingeniør innen Automasjon søkes til lærerstilling",
+   "Tilkallingsvikar lærer i engelsk og norsk"
+  ]
+ },
+ "Kontor og økonomi / Bank finans forsikring": {
+  "n": 91,
+  "omrade": {
+   "Økonomi og finans": 74,
+   "Markedsføring og kommunikasjon": 8,
+   "Jus": 2,
+   "Salg og kundeservice": 1,
+   "Kontor, HR og administrasjon": 1,
+   "IT og utvikling": 3,
+   "Digitalisering og produkt": 1,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "Growth VP - Sitecom",
+   "Landkreditt Forsikring- Forsikringsrådgiver",
+   "Business Trainees"
+  ]
+ },
+ "Helse og sosial / Psykolog": {
+  "n": 88,
+  "omrade": {
+   "Helse og omsorg": 88
+  },
+  "eks": [
+   "Psykologer i Bergen (Heltid/Deltid)",
+   "Psykolog og fagkoordinator",
+   "Spesialist i voksenpsykologi"
+  ]
+ },
+ "Psykologer": {
+  "n": 86,
+  "omrade": {
+   "Helse og omsorg": 86
+  },
+  "eks": [
+   "Psykologer i Bergen (Heltid/Deltid)",
+   "Psykolog og fagkoordinator",
+   "Spesialist i voksenpsykologi"
+  ]
+ },
+ "Salg og service / Frisør og velvære": {
+  "n": 85,
+  "omrade": {
+   "Service, mat og reiseliv": 83,
+   "Helse og omsorg": 1,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Balanzera søkjer frisør - grøn salong på Frogner i Oslo 🌿",
+   "Frisør - Svennebrev påkrevd - Rudshøgda",
+   "Vi har plass til én til på laget – er det deg? ✂️"
+  ]
+ },
+ "Kontor og økonomi / Juridisk arbeid": {
+  "n": 85,
+  "omrade": {
+   "Jus": 71,
+   "Ingeniør og teknikk": 1,
+   "IT og utvikling": 4,
+   "Økonomi og finans": 6,
+   "Kontor, HR og administrasjon": 1,
+   "Digitalisering og produkt": 2
+  },
+  "eks": [
+   "Advokat/advokatfullmektig",
+   "Er du vår nye studentmedarbeider til advokatfirma",
+   "Juridisk rådgiver/saksbehandler i 50 - 100% stilling"
+  ]
+ },
+ "Elektrikere": {
+  "n": 80,
+  "omrade": {
+   "Markedsføring og kommunikasjon": 1,
+   "Håndverk, bygg og industri": 77,
+   "IT og utvikling": 1,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Har du fagbrev som elektriker, og har lyst til å prøve deg i",
+   "Faglig ansvarlig – for deg som fortsatt ønsker å være elektr",
+   "Bli med på et av Norges største offshoreprosjekter"
+  ]
+ },
+ "Håndverkere / Rørlegger": {
+  "n": 78,
+  "omrade": {
+   "Håndverk, bygg og industri": 73,
+   "Ingeniør og teknikk": 3,
+   "Markedsføring og kommunikasjon": 2
+  },
+  "eks": [
+   "Anleggsrørlegger",
+   "Skilled Welders (111 / 136) – Long-Term Projects in Norway",
+   "Skilled Plate Workers (Platers) – Long-Term Projects in Norw"
+  ]
+ },
+ "Rådgivere innen sosiale fagfelt": {
+  "n": 78,
+  "omrade": {
+   "Helse og omsorg": 77,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Ungdomsarbeidar 20-30% i kristent arbeid på Lye Forsamlingsh",
+   "Ungdomsarbeider",
+   "Miljøterapeuter med erfaring fra barnevernsinstitusjon"
+  ]
+ },
+ "Håndverkere / Tømrer og snekker": {
+  "n": 73,
+  "omrade": {
+   "IT og utvikling": 2,
+   "Håndverk, bygg og industri": 68,
+   "Ingeniør og teknikk": 3
+  },
+  "eks": [
+   "VIL DU HA EN TØMRERJOBB DER DU TRIVES, UTVIKLER DEG – OG BLI",
+   "Tømrer Even Rom As søker tømrer",
+   "Tømrere søkes til Haugesund!"
+  ]
+ },
+ "Andre administrative ledere": {
+  "n": 72,
+  "omrade": {
+   "Håndverk, bygg og industri": 3,
+   "Konsulent og rådgivning": 50,
+   "Ingeniør og teknikk": 5,
+   "IT og utvikling": 4,
+   "Digitalisering og produkt": 5,
+   "Økonomi og finans": 2,
+   "Markedsføring og kommunikasjon": 1,
+   "Helse og omsorg": 1,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Skilled Plate Workers (Platers) – Long-Term Projects in Norw",
+   "Vil du være med på reisen mot en mer bærekraftig byggenæring",
+   "Assemblin Hallingdal søker prosjektleder/prosjektleder train"
+  ]
+ },
+ "Bygg og anlegg / Ingeniør bygg": {
+  "n": 72,
+  "omrade": {
+   "Ingeniør og teknikk": 69,
+   "IT og utvikling": 2,
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Ingeniør - 100 % stillling",
+   "Summer Internship 2027",
+   "Vi søker 100 sommerstudenter fra nord til sør!"
+  ]
+ },
+ "Selgere (engros)": {
+  "n": 69,
+  "omrade": {
+   "Økonomi og finans": 5,
+   "Markedsføring og kommunikasjon": 3,
+   "Salg og kundeservice": 60,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Kickstart din salgsreise! Vil du ha en jobb hvor du påvirker",
+   "Møtebooker innen IT & IT-sikkehetsbransjen (2 stillinger)",
+   "Salgskonsulent B2B – Ubegrensede provisjonsmuligheter"
+  ]
+ },
+ "Kjøkkenassistenter": {
+  "n": 68,
+  "omrade": {
+   "Service, mat og reiseliv": 63,
+   "Markedsføring og kommunikasjon": 1,
+   "Helse og omsorg": 3,
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Vi søker deg som har fylt 18 år.",
+   "Vi søker kjøkkenassistenter, tilkallingsvikarer",
+   "Er du kreativ og glad i mat ?"
+  ]
+ },
+ "Tømrere og snekkere": {
+  "n": 68,
+  "omrade": {
+   "IT og utvikling": 2,
+   "Håndverk, bygg og industri": 65,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "VIL DU HA EN TØMRERJOBB DER DU TRIVES, UTVIKLER DEG – OG BLI",
+   "Tømrer Even Rom As søker tømrer",
+   "Tømrere søkes til Haugesund!"
+  ]
+ },
+ "Helse og sosial / Tannhelse/-pleie": {
+  "n": 62,
+  "omrade": {
+   "Helse og omsorg": 62
+  },
+  "eks": [
+   "Tannlege søkes – overta en etablert pasientportefølje med hø",
+   "Tannlege ved Grong tannklinikk",
+   "Tannlege ved Ytre Namdal tannklinikk"
+  ]
+ },
+ "IT / Drift, vedlikehold": {
+  "n": 61,
+  "omrade": {
+   "IT og utvikling": 53,
+   "Markedsføring og kommunikasjon": 2,
+   "Ingeniør og teknikk": 1,
+   "Digitalisering og produkt": 2,
+   "Håndverk, bygg og industri": 3
+  },
+  "eks": [
+   "IT & Infrastructure Engineer",
+   "Trainee i Vefsn kommune",
+   "Summer Internship 2027 - bruk kunnskapen din til å løse utfo"
+  ]
+ },
+ "Servitører": {
+  "n": 60,
+  "omrade": {
+   "Service, mat og reiseliv": 60
+  },
+  "eks": [
+   "servitør",
+   "Dyktige servitører søkes på Restauranthuset Malin i Sogndal ",
+   "Servitør søkes til O'Learys Hemsedal"
+  ]
+ },
+ "Sikkerhet og beredskap / Politi, fengsel og toll": {
+  "n": 60,
+  "omrade": {
+   "Sikkerhet og beredskap": 47,
+   "Data og analyse": 2,
+   "Helse og omsorg": 5,
+   "Kontor, HR og administrasjon": 2,
+   "Økonomi og finans": 1,
+   "Ingeniør og teknikk": 1,
+   "IT og utvikling": 1,
+   "Digitalisering og produkt": 1
+  },
+  "eks": [
+   "Politibetjent ved Innhavet/Steigen politistasjoner",
+   "Politioverbetjent / etterretningsanalytiker",
+   "Politibetjent 3/2"
+  ]
+ },
+ "Legespesialister": {
+  "n": 59,
+  "omrade": {
+   "Helse og omsorg": 59
+  },
+  "eks": [
+   "Vi søker lege til stilling som regional fagekspert i e-helse",
+   "Doktorgradsstipendiat i helsevitenskap - implementering av k",
+   "Nevrofysiologi - teknikar"
+  ]
+ },
+ "Sikkerhet og beredskap / Brann-, utryknings- og redningspersonell": {
+  "n": 57,
+  "omrade": {
+   "Helse og omsorg": 30,
+   "Sikkerhet og beredskap": 27
+  },
+  "eks": [
+   "Koordinator/Sykepleier/Paramedic – Legevakt",
+   "Sykepleier / paramedisiner søkes til legevakt – flere oppdra",
+   "Brannrådgiver søkes"
+  ]
+ },
+ "Helse og sosial / Bioingeniør": {
+  "n": 56,
+  "omrade": {
+   "Ingeniør og teknikk": 47,
+   "Helse og omsorg": 5,
+   "Kontor, HR og administrasjon": 3,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "Bioingeniør til oppdrag i Vestland",
+   "Ferievikarer sommer 2027",
+   "Vi søker nye medarbeidere"
+  ]
+ },
+ "Salg og service / Markedsføring og reklame": {
+  "n": 56,
+  "omrade": {
+   "Digitalisering og produkt": 8,
+   "IT og utvikling": 7,
+   "Markedsføring og kommunikasjon": 35,
+   "Data og analyse": 2,
+   "Kontor, HR og administrasjon": 1,
+   "Salg og kundeservice": 1,
+   "Helse og omsorg": 1,
+   "Design, kultur og media": 1
+  },
+  "eks": [
+   "Sommarstudent i SFE 2027 - Bli med og utvikle den fornybare ",
+   "Produktutvikler innen matproduksjon",
+   "Sushi og Thai søker kreativ innholdsskaper / UCG"
+  ]
+ },
+ "Frisører": {
+  "n": 53,
+  "omrade": {
+   "Service, mat og reiseliv": 52,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Balanzera søkjer frisør - grøn salong på Frogner i Oslo 🌿",
+   "Frisør - Svennebrev påkrevd - Rudshøgda",
+   "Vi har plass til én til på laget – er det deg? ✂️"
+  ]
+ },
+ "Bioingeniører": {
+  "n": 50,
+  "omrade": {
+   "Ingeniør og teknikk": 46,
+   "Helse og omsorg": 1,
+   "Kontor, HR og administrasjon": 2,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "Bioingeniør til oppdrag i Vestland",
+   "Bioingeniør, bioingeniørstudent",
+   "Ferievikar 2027 - Bioingeniør, bioingeniørstudenter, Kristia"
+  ]
+ },
+ "Kultur og kreative yrker / Journalistikk, kommunikasjon og litteratur": {
+  "n": 50,
+  "omrade": {
+   "IT og utvikling": 3,
+   "Markedsføring og kommunikasjon": 39,
+   "Kontor, HR og administrasjon": 1,
+   "Håndverk, bygg og industri": 1,
+   "Digitalisering og produkt": 1,
+   "Helse og omsorg": 1,
+   "Ingeniør og teknikk": 2,
+   "Data og analyse": 1,
+   "Design, kultur og media": 1
+  },
+  "eks": [
+   "Summer Internship 2027 - bruk kunnskapen din til å løse utfo",
+   "Performance- og kampanjeansvarlig",
+   "Forsvarets forum søker vernepliktige journalister"
+  ]
+ },
+ "Skoleassistenter": {
+  "n": 49,
+  "omrade": {
+   "Undervisning og barnehage": 47,
+   "Helse og omsorg": 2
+  },
+  "eks": [
+   "Vikarpool for SFO og andre ansatte i skole, skoleåret 2026-2",
+   "Vil du være tilkallingsvikar innen skole og/eller SFO i Løte",
+   "Tilkallingsvikarer - kommunale grunnskoler - fagarbeidere og"
+  ]
+ },
+ "Kultur og kreative yrker / Religiøst arbeid": {
+  "n": 49,
+  "omrade": {
+   "Design, kultur og media": 47,
+   "Helse og omsorg": 2
+  },
+  "eks": [
+   "Vågsbygd misjonskirke søker hovedpastor (50-100%)",
+   "Sokneprest i Ytre Helgeland prosti med Bindal som tjenestest",
+   "Sokneprest i Voksen menighet, Vestre Aker prosti"
+  ]
+ },
+ "Industri og produksjon / Fysikk, kjemi og metallurgi": {
+  "n": 49,
+  "omrade": {
+   "Ingeniør og teknikk": 37,
+   "IT og utvikling": 3,
+   "Data og analyse": 2,
+   "Håndverk, bygg og industri": 6,
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "Trainee i Alcoa",
+   "Prosessingeniør innen bioteknologisk produksjon",
+   "Process Engineer (Team leader)"
+  ]
+ },
+ "Personal- og karriererådgivere": {
+  "n": 48,
+  "omrade": {
+   "Kontor, HR og administrasjon": 43,
+   "Økonomi og finans": 1,
+   "Konsulent og rådgivning": 1,
+   "IT og utvikling": 2,
+   "Markedsføring og kommunikasjon": 1
+  },
+  "eks": [
+   "Rekrutteringskonsulent",
+   "Vil du ha en meningsfull jobb hvor du virkelig kan gjøre en ",
+   "Ønskjer du å skaffa deg spanande og meiningsfull jobb på hel"
+  ]
+ },
+ "Helse og sosial / Farmasøytisk og apotekerarbeid": {
+  "n": 48,
+  "omrade": {
+   "Helse og omsorg": 48
+  },
+  "eks": [
+   "Farmasøyt - Apotek 1 Jærhagen",
+   "Farmasøyt - Apotek 1 Sunndal - mulighet for sletting av stud",
+   "Farmasøyt - Apotek 1 Stokmarknes - mulighet for sletting av "
+  ]
+ },
+ "Farmasøyter": {
+  "n": 48,
+  "omrade": {
+   "Helse og omsorg": 48
+  },
+  "eks": [
+   "Farmasøyt - Apotek 1 Jærhagen",
+   "Farmasøyt - Apotek 1 Sunndal - mulighet for sletting av stud",
+   "Farmasøyt - Apotek 1 Stokmarknes - mulighet for sletting av "
+  ]
+ },
+ "Rørleggere og VVS-montører": {
+  "n": 47,
+  "omrade": {
+   "Håndverk, bygg og industri": 44,
+   "Ingeniør og teknikk": 1,
+   "Markedsføring og kommunikasjon": 2
+  },
+  "eks": [
+   "Anleggsrørlegger",
+   "Rørlegger søkes!",
+   "Rørlegger"
+  ]
+ },
+ "Tannleger": {
+  "n": 47,
+  "omrade": {
+   "Helse og omsorg": 47
+  },
+  "eks": [
+   "Tannlege søkes – overta en etablert pasientportefølje med hø",
+   "Tannlege ved Grong tannklinikk",
+   "Tannlege ved Ytre Namdal tannklinikk"
+  ]
+ },
+ "Kontormedarbeidere": {
+  "n": 47,
+  "omrade": {
+   "Kontor, HR og administrasjon": 43,
+   "Økonomi og finans": 2,
+   "Markedsføring og kommunikasjon": 2
+  },
+  "eks": [
+   "Administrasjonsmedarbeider (polsktalende) – åpen søknad for ",
+   "Sekretær sommaren 2027",
+   "kontormedarbeider – booking, salg og administrasjon"
+  ]
+ },
+ "Jurister og advokater": {
+  "n": 47,
+  "omrade": {
+   "Jus": 41,
+   "Økonomi og finans": 5,
+   "Digitalisering og produkt": 1
+  },
+  "eks": [
+   "Advokat/advokatfullmektig",
+   "Er du vår nye studentmedarbeider til advokatfirma",
+   "Juridisk rådgiver/saksbehandler i 50 - 100% stilling"
+  ]
+ },
+ "Gatekjøkken- og kafémedarbeidere mv.": {
+  "n": 46,
+  "omrade": {
+   "Salg og kundeservice": 37,
+   "Service, mat og reiseliv": 8,
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Åpen søknad - McDonald's Nadderud",
+   "Multimedabeider på en unik  Peppes bar og restaurant ?",
+   "Veikro søker nytt teammedlem"
+  ]
+ },
+ "Bygningsingeniører": {
+  "n": 46,
+  "omrade": {
+   "Ingeniør og teknikk": 44,
+   "Håndverk, bygg og industri": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Ingeniør - 100 % stillling",
+   "Sommerstudenter hos Samferdselsavdelingen i Trøndelag fylkes",
+   "Sommerjobb 2027 – Bygg Nord Norge"
+  ]
+ },
+ "Programvareutviklere": {
+  "n": 45,
+  "omrade": {
+   "IT og utvikling": 42,
+   "Markedsføring og kommunikasjon": 2,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Bli en del av vårt ingeniørnettverk innen automasjon/softwar",
+   "Kampanje-rådgiver / SEO-utvikler - Porsgrunn",
+   "Dynamics 365 konsulent"
+  ]
+ },
+ "Natur og miljø / Skogbruk, gartnerarbeid og hagebruk": {
+  "n": 45,
+  "omrade": {
+   "Natur og miljø": 34,
+   "Ingeniør og teknikk": 6,
+   "IT og utvikling": 1,
+   "Håndverk, bygg og industri": 3,
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "Har du erfaring med skifer og stein?",
+   "Greenkeepers/Banemedarbeidere 2027 sesongen",
+   "Erfaren anleggsgartner"
+  ]
+ },
+ "Salgs- og markedssjefer": {
+  "n": 45,
+  "omrade": {
+   "Økonomi og finans": 1,
+   "Salg og kundeservice": 28,
+   "Digitalisering og produkt": 9,
+   "IT og utvikling": 2,
+   "Markedsføring og kommunikasjon": 3,
+   "Konsulent og rådgivning": 1,
+   "Service, mat og reiseliv": 1
+  },
+  "eks": [
+   "Er du salgslederen som kan utvikle mennesker, bygge struktur",
+   "Sales Manager (Oslo)",
+   "Account Manager – bygg din egen kundeportefølje i Oslo"
+  ]
+ },
+ "Håndverkere / Vaktmester": {
+  "n": 44,
+  "omrade": {
+   "Håndverk, bygg og industri": 40,
+   "Ingeniør og teknikk": 4
+  },
+  "eks": [
+   "Sommarjobb 2027 - vedlikehaldsarbeid (Ålfoten)",
+   "Sommarjobb 2027 - vedlikehaldsarbeid (Svelgen)",
+   "Vaktmester / Driftstekniker - Stor-Oslo"
+  ]
+ },
+ "Bil-, drosje- og varebilførere": {
+  "n": 43,
+  "omrade": {
+   "Logistikk og transport": 38,
+   "Økonomi og finans": 1,
+   "Markedsføring og kommunikasjon": 1,
+   "Service, mat og reiseliv": 3
+  },
+  "eks": [
+   "Taxi Driver - Klasse B førerkort - Oslo",
+   "Taxisjåfør i Bergen",
+   "Drosjesjåfør"
+  ]
+ },
+ "Geistlige yrker": {
+  "n": 42,
+  "omrade": {
+   "Design, kultur og media": 42
+  },
+  "eks": [
+   "Vågsbygd misjonskirke søker hovedpastor (50-100%)",
+   "Sokneprest i Ytre Helgeland prosti med Bindal som tjenestest",
+   "Sokneprest i Voksen menighet, Vestre Aker prosti"
+  ]
+ },
+ "Utdanning / Instruktører  og pedagoger": {
+  "n": 42,
+  "omrade": {
+   "Undervisning og barnehage": 40,
+   "Salg og kundeservice": 1,
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "Universitetslektor/førstelektor i spesialpedagogikk",
+   "Teiknspråkspedagog",
+   "Engasjerte trafikklærere søkes"
+  ]
+ },
+ "Salg og service / Personlig tjenesteyting": {
+  "n": 41,
+  "omrade": {
+   "Service, mat og reiseliv": 28,
+   "Markedsføring og kommunikasjon": 2,
+   "Ingeniør og teknikk": 1,
+   "Konsulent og rådgivning": 1,
+   "Håndverk, bygg og industri": 2,
+   "IT og utvikling": 3,
+   "Digitalisering og produkt": 1,
+   "Kontor, HR og administrasjon": 1,
+   "Helse og omsorg": 2
+  },
+  "eks": [
+   "Ledige helgestillingar - avdeling for personar med demens",
+   "Vil du lede laget som holder Bergen i bevegelse?",
+   "Ledig stilling som kyrkjeverje i Kviteseid"
+  ]
+ },
+ "Transport og lager / Sjøfart": {
+  "n": 41,
+  "omrade": {
+   "Logistikk og transport": 40,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Tilkallingsvikar som skipsfører, maskinist, motormann og mat",
+   "Tilkallingsvikar som skipsfører, maskinist, motormann og mat",
+   "Tilkallingsvikar som skipsfører, maskinist, motormann og mat"
+  ]
+ },
+ "Reklame- og markedsføringsrådgivere": {
+  "n": 40,
+  "omrade": {
+   "Digitalisering og produkt": 8,
+   "IT og utvikling": 7,
+   "Markedsføring og kommunikasjon": 23,
+   "Kontor, HR og administrasjon": 1,
+   "Salg og kundeservice": 1
+  },
+  "eks": [
+   "Sommarstudent i SFE 2027 - Bli med og utvikle den fornybare ",
+   "Produktutvikler innen matproduksjon",
+   "Marketing Manager"
+  ]
+ },
+ "Helse og sosial / Fysioterapeut": {
+  "n": 40,
+  "omrade": {
+   "Helse og omsorg": 40
+  },
+  "eks": [
+   "Signo Vivo søker tilkallingsvikarer",
+   "Fysioterapeut som liker å gå på ski søkes",
+   "Ferievikar Skodje og Ørskog omsorgsdistrikt - sjukeheimar, h"
+  ]
+ },
+ "Utdanning / Forskningsarbeid": {
+  "n": 40,
+  "omrade": {
+   "Helse og omsorg": 2,
+   "Kontor, HR og administrasjon": 3,
+   "Økonomi og finans": 17,
+   "Undervisning og barnehage": 8,
+   "Markedsføring og kommunikasjon": 1,
+   "Digitalisering og produkt": 3,
+   "Jus": 1,
+   "Data og analyse": 2,
+   "IT og utvikling": 2,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Vil du være med å påvirke ulike aktører for å forsvare Norge",
+   "Lederstøtte Tilrettelagte tjenester sør",
+   "Vil du jobbe i skjæringspunktet mellom pensjonsfag, analyse "
+  ]
+ },
+ "Andre sivilingeniører( unntatt elektroteknologi)": {
+  "n": 39,
+  "omrade": {
+   "Ingeniør og teknikk": 37,
+   "Markedsføring og kommunikasjon": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Hardware Reliability Manager",
+   "Vi søker prosjektingeniører innen både mekanisk og automasjo",
+   "Ready to Work Hands-On with Technology Around the World?"
+  ]
+ },
+ "Anleggsmaskin- og industrimekanikere": {
+  "n": 38,
+  "omrade": {
+   "Ingeniør og teknikk": 30,
+   "Håndverk, bygg og industri": 8
+  },
+  "eks": [
+   "VI SØKER SERVICETEKNIKERE / LANDBRUKSMEKANIKERE",
+   "Vi søker Industrimekanikere!",
+   "Mekaniker med fast stilling søkes til Nord-Norge."
+  ]
+ },
+ "Bygg og anlegg / Maskin- og kranfører": {
+  "n": 38,
+  "omrade": {
+   "Håndverk, bygg og industri": 37,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Vi er på jakt etter maskinførere",
+   "Søker kombinert gravemaskinfører og asfaltør med C(CE) serti",
+   "Traktorsjåfører til brøyting og strøing søkes"
+  ]
+ },
+ "Helse og sosial / Ergoterapeut": {
+  "n": 38,
+  "omrade": {
+   "Helse og omsorg": 38
+  },
+  "eks": [
+   "Signo Vivo søker tilkallingsvikarer",
+   "100 % fast stilling som ergoterapeut",
+   "Spesialergoterapeut/Ergoterapeut"
+  ]
+ },
+ "Jordmødre": {
+  "n": 38,
+  "omrade": {
+   "Helse og omsorg": 38
+  },
+  "eks": [
+   "Jordmor som ønsker å reise for oppdrag over jul/nyttår",
+   "Jordmor",
+   "Jordmor søkes til sommeroppdrag i Oslo"
+  ]
+ },
+ "Andre ledere av produksjon og tjenesteyting": {
+  "n": 36,
+  "omrade": {
+   "Service, mat og reiseliv": 24,
+   "Markedsføring og kommunikasjon": 2,
+   "Ingeniør og teknikk": 1,
+   "Konsulent og rådgivning": 1,
+   "Håndverk, bygg og industri": 2,
+   "IT og utvikling": 3,
+   "Kontor, HR og administrasjon": 1,
+   "Helse og omsorg": 2
+  },
+  "eks": [
+   "Ledige helgestillingar - avdeling for personar med demens",
+   "Vil du lede laget som holder Bergen i bevegelse?",
+   "Ledig stilling som kyrkjeverje i Kviteseid"
+  ]
+ },
+ "Sikkerhet og beredskap / Vakt-, sikrings- og kontrollarbeid": {
+  "n": 36,
+  "omrade": {
+   "Sikkerhet og beredskap": 33,
+   "Økonomi og finans": 1,
+   "Helse og omsorg": 1,
+   "Jus": 1
+  },
+  "eks": [
+   "Vil Du Jobbe som ordensvakt i Oslo? Vi Har de Mest Spennende",
+   "Tilkallingsvikar badevert i Vennesla svømmehall",
+   "VAKT"
+  ]
+ },
+ "Utdanning / Ledere av undervisning og utdanning": {
+  "n": 36,
+  "omrade": {
+   "Undervisning og barnehage": 33,
+   "Økonomi og finans": 1,
+   "Konsulent og rådgivning": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Rektor",
+   "Rektor",
+   "Rektor Levangsheia Montessoriskole"
+  ]
+ },
+ "Ledere av utdanning og undervisning": {
+  "n": 36,
+  "omrade": {
+   "Undervisning og barnehage": 33,
+   "Økonomi og finans": 1,
+   "Konsulent og rådgivning": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Rektor",
+   "Rektor",
+   "Rektor Levangsheia Montessoriskole"
+  ]
+ },
+ "Helse og sosial / Radiograf og audiograf": {
+  "n": 36,
+  "omrade": {
+   "Helse og omsorg": 36
+  },
+  "eks": [
+   "Er du radiograf med erfaring innen mammografi?",
+   "Radiograf / radiografstudent",
+   "Sommervikarer"
+  ]
+ },
+ "Håndverkere / Murer": {
+  "n": 35,
+  "omrade": {
+   "Håndverk, bygg og industri": 34,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Murere 2026 til Trondheim",
+   "Looking for Skilled Tilers Who Take Pride in Quality Work",
+   "Bergen Mur & Puss AS søker to murere/flisleggere i 100 % sti"
+  ]
+ },
+ "Lastebil- og trailersjåfører": {
+  "n": 35,
+  "omrade": {
+   "Service, mat og reiseliv": 1,
+   "Håndverk, bygg og industri": 2,
+   "Logistikk og transport": 32
+  },
+  "eks": [
+   "Lastebilsjåfører søkes til oppdrag med slamsuger",
+   "flange operator/ flenseoperatør",
+   "Lokal skapbilsjåfør kl. C - Lagerarbeid - Bryne"
+  ]
+ },
+ "Lektorer mv. i videregående skole": {
+  "n": 35,
+  "omrade": {
+   "Undervisning og barnehage": 35
+  },
+  "eks": [
+   "Tilkallingsvikar lærer i engelsk og norsk",
+   "Undervisningsvikariat i spansk",
+   "Faglærer i realfag"
+  ]
+ },
+ "Radiografer mv.": {
+  "n": 35,
+  "omrade": {
+   "Helse og omsorg": 35
+  },
+  "eks": [
+   "Er du radiograf med erfaring innen mammografi?",
+   "Radiograf / radiografstudent",
+   "Sommervikarer"
+  ]
+ },
+ "Fysioterapeuter": {
+  "n": 35,
+  "omrade": {
+   "Helse og omsorg": 35
+  },
+  "eks": [
+   "Fysioterapeut som liker å gå på ski søkes",
+   "Fysioterapeut for barn/unge",
+   "Vi ser etter deg som er en faglig engasjert fysioterapeut og"
+  ]
+ },
+ "Kultur og kreative yrker / Museum, bibliotek, arkiv": {
+  "n": 35,
+  "omrade": {
+   "Kontor, HR og administrasjon": 30,
+   "Markedsføring og kommunikasjon": 1,
+   "IT og utvikling": 3,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "50% stilling som bibliotekmedarbeidar / konsulent ved Ullens",
+   "50% stilling som bibliotekmedarbeidar / konsulent ved Ullens",
+   "Vil du være med og sikre våre militære kommunikasjonssysteme"
+  ]
+ },
+ "Yrkesfaglærere": {
+  "n": 34,
+  "omrade": {
+   "Ingeniør og teknikk": 2,
+   "Undervisning og barnehage": 24,
+   "Design, kultur og media": 1,
+   "Håndverk, bygg og industri": 1,
+   "Helse og omsorg": 1,
+   "IT og utvikling": 2,
+   "Logistikk og transport": 1,
+   "Økonomi og finans": 1,
+   "Natur og miljø": 1
+  },
+  "eks": [
+   "Ingeniør innen Automasjon søkes til lærerstilling",
+   "Stipendiatstilling om kjønn og teknologi",
+   "Høgskolelektor i keramikk 50 %"
+  ]
+ },
+ "Forsikringsagenter": {
+  "n": 34,
+  "omrade": {
+   "Økonomi og finans": 23,
+   "Markedsføring og kommunikasjon": 7,
+   "Jus": 2,
+   "Kontor, HR og administrasjon": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Landkreditt Forsikring- Forsikringsrådgiver",
+   "Forsikringsrådgiver | Gode inntjeningsmuligheter | Straume",
+   "Er du en uredd relasjonsbygger som motiveres av å oppnå gode"
+  ]
+ },
+ "Industri og produksjon / Matproduksjon og næringsmiddelarbeid": {
+  "n": 33,
+  "omrade": {
+   "Håndverk, bygg og industri": 32,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Production worker, with either English, Russian, Lithuanian ",
+   "Fillet trimmer for salmon factory, with either English, Russ",
+   "Fillet trimmer for salmon factory, with either English, Russ"
+  ]
+ },
+ "Kosmetologer mv.": {
+  "n": 32,
+  "omrade": {
+   "Service, mat og reiseliv": 31,
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "Hudterapeut søkes til fleksibel stilling",
+   "Permanent makeup-artist (PMU) – Bryn / Lepper / Eyeliner",
+   "Vi søker dyktig negldesigner"
+  ]
+ },
+ "Politibetjenter mv.": {
+  "n": 32,
+  "omrade": {
+   "Sikkerhet og beredskap": 27,
+   "Data og analyse": 2,
+   "Kontor, HR og administrasjon": 1,
+   "Økonomi og finans": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Politibetjent ved Innhavet/Steigen politistasjoner",
+   "Politioverbetjent / etterretningsanalytiker",
+   "Politibetjent 3/2"
+  ]
+ },
+ "Elektronikkingeniører": {
+  "n": 31,
+  "omrade": {
+   "Ingeniør og teknikk": 21,
+   "IT og utvikling": 5,
+   "Håndverk, bygg og industri": 4,
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "Vil du være med å utvikle teknologi som driver den grønne om",
+   "Bli en del av vårt ingeniørnettverk innen automasjon/softwar",
+   "Ingeniør innen Automasjon søkes til lærerstilling"
+  ]
+ },
+ "Bygg og anlegg / Arealplanlegging og arkitektur": {
+  "n": 31,
+  "omrade": {
+   "Ingeniør og teknikk": 27,
+   "IT og utvikling": 3,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "Vi søker 100 sommerstudenter fra nord til sør!",
+   "Byplanlegger i seksjon Private planer (1 fast stilling og 1 ",
+   "Har du oversikt når det skjer mye på én gang?"
+  ]
+ },
+ "Ergoterapeuter": {
+  "n": 31,
+  "omrade": {
+   "Helse og omsorg": 31
+  },
+  "eks": [
+   "100 % fast stilling som ergoterapeut",
+   "Spesialergoterapeut/Ergoterapeut",
+   "Ergoterapeut - vikariatstilling ved Grønnegata 103 boligtjen"
+  ]
+ },
+ "Renholdere i virksomheter": {
+  "n": 30,
+  "omrade": {
+   "Service, mat og reiseliv": 25,
+   "Helse og omsorg": 3,
+   "Håndverk, bygg og industri": 1,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Vi søker tilkallingsvikarer til renholdsavdelingen",
+   "Housekeeping Medarbeider - Skiftleder Home Hotel Hammer",
+   "Renholder"
+  ]
+ },
+ "Håndverkere / Platearbeider og sveiser": {
+  "n": 29,
+  "omrade": {
+   "Håndverk, bygg og industri": 27,
+   "Markedsføring og kommunikasjon": 1,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Skilled Welders (111 / 136) – Long-Term Projects in Norway",
+   "Skilled Welders (111 / 136) – Long-Term Projects in Norway",
+   "flange operator/ flenseoperatør"
+  ]
+ },
+ "Selgere (engros);": {
+  "n": 29,
+  "omrade": {
+   "Økonomi og finans": 4,
+   "Markedsføring og kommunikasjon": 1,
+   "Kontor, HR og administrasjon": 2,
+   "Salg og kundeservice": 19,
+   "Digitalisering og produkt": 1,
+   "Natur og miljø": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Tjen 60 000–70 000 kr/mnd i Drammen — fastlønn, høy provisjo",
+   "Performance- og kampanjeansvarlig",
+   "På jakt etter en deltidsjobb ved siden av studier? Bli med p"
+  ]
+ },
+ "Natur og miljø / Veterinærer og dyrepleiere": {
+  "n": 28,
+  "omrade": {
+   "Helse og omsorg": 26,
+   "Kontor, HR og administrasjon": 1,
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Veterinær søkes til ekstrajobb",
+   "Experienced DOG GROOMER in OSLO – 1 Month Free Accommodation",
+   "Hundefrisør med erfaring"
+  ]
+ },
+ "Kundesentermedarbeidere": {
+  "n": 28,
+  "omrade": {
+   "Kontor, HR og administrasjon": 26,
+   "Økonomi og finans": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Lager og kundeservice medarbeider",
+   "Trives du med kundeservice ?",
+   "Customer Support - Oslo"
+  ]
+ },
+ "Logistikkmedarbeidere": {
+  "n": 27,
+  "omrade": {
+   "Logistikk og transport": 25,
+   "Håndverk, bygg og industri": 1,
+   "Salg og kundeservice": 1
+  },
+  "eks": [
+   "Production Operators",
+   "Logistikkmedarbeider søkes i Narvik",
+   "Logistikk- og lagermedarbeider – bli med på laget på Helgela"
+  ]
+ },
+ "Anleggsmaskinførere": {
+  "n": 27,
+  "omrade": {
+   "Håndverk, bygg og industri": 26,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Vi er på jakt etter maskinførere",
+   "Søker kombinert gravemaskinfører og asfaltør med C(CE) serti",
+   "Vi søker asfaltarbeidere / We are hiring asphaltworkers"
+  ]
+ },
+ "Kopper- og blikkenslagere": {
+  "n": 27,
+  "omrade": {
+   "Håndverk, bygg og industri": 27
+  },
+  "eks": [
+   "Blikkenslager søkes!",
+   "Blikkenslagere søkes til ledig stilling hos Folle Tak og Ved",
+   "Ventilasjonsmontør/ Blikkenslager"
+  ]
+ },
+ "Vaktmestere": {
+  "n": 27,
+  "omrade": {
+   "Håndverk, bygg og industri": 26,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Sommarjobb 2027 - vedlikehaldsarbeid (Ålfoten)",
+   "Sommarjobb 2027 - vedlikehaldsarbeid (Svelgen)",
+   "Vaktmester / Driftstekniker - Stor-Oslo"
+  ]
+ },
+ "Automatikere": {
+  "n": 26,
+  "omrade": {
+   "Håndverk, bygg og industri": 24,
+   "Ingeniør og teknikk": 2
+  },
+  "eks": [
+   "Trainee i MOMEK",
+   "Vi søker Elektrikere, Automatikere og Tavlemontører!",
+   "Skipselektriker / Servicetekniker Maritim"
+  ]
+ },
+ "Hotellresepsjonister": {
+  "n": 26,
+  "omrade": {
+   "Service, mat og reiseliv": 25,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Hotellmedarbeider",
+   "Resepsjonist/bookingmedarbeider søkes til Savalen Fjellhotel",
+   "Thon Hotel Tromsø søker resepsjonist til fast 20% stilling"
+  ]
+ },
+ "Sikkerhetsanalytikere mv.": {
+  "n": 26,
+  "omrade": {
+   "IT og utvikling": 24,
+   "Data og analyse": 2
+  },
+  "eks": [
+   "Cyber Security Officer",
+   "Ønsker du å bidra til videreutvikling og realisering av våre",
+   "Sikkerhetsarkitekt"
+  ]
+ },
+ "Fengselsbetjenter": {
+  "n": 26,
+  "omrade": {
+   "Helse og omsorg": 5,
+   "Sikkerhet og beredskap": 19,
+   "Ingeniør og teknikk": 1,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Fengselsbetjent i ungdomsfengsel",
+   "Tilkallingsvikarar og sommervikarar i ungdomsfengsel",
+   "Ferievikarer i Haugaland fengsel, avdeling Sandeid"
+  ]
+ },
+ "Håndverkere / Maler": {
+  "n": 25,
+  "omrade": {
+   "Håndverk, bygg og industri": 25
+  },
+  "eks": [
+   "Erfarne malere 2026 !",
+   "Selvstendig billakkerer",
+   "Bergen Smartrepair AS / Hiring an Automotive Painter"
+  ]
+ },
+ "Gartnere": {
+  "n": 25,
+  "omrade": {
+   "Natur og miljø": 18,
+   "Ingeniør og teknikk": 4,
+   "Helse og omsorg": 1,
+   "Håndverk, bygg og industri": 2
+  },
+  "eks": [
+   "Har du erfaring med skifer og stein?",
+   "Greenkeepers/Banemedarbeidere 2027 sesongen",
+   "Erfaren anleggsgartner"
+  ]
+ },
+ "Ambulansepersonell": {
+  "n": 25,
+  "omrade": {
+   "Helse og omsorg": 18,
+   "Sikkerhet og beredskap": 7
+  },
+  "eks": [
+   "Koordinator/Sykepleier/Paramedic – Legevakt",
+   "Sykepleier / paramedisiner søkes til legevakt – flere oppdra",
+   "Sykepleier, paramedisiner eller medisinstudent"
+  ]
+ },
+ "Operatører innen næringsmiddelproduksjon": {
+  "n": 25,
+  "omrade": {
+   "Håndverk, bygg og industri": 24,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Production worker, with either English, Russian, Lithuanian ",
+   "Fillet trimmer for salmon factory, with either English, Russ",
+   "Forklift-driver/Production worker, with English and one of R"
+  ]
+ },
+ "Helse og sosial / Leder innenfor helsetjenester": {
+  "n": 25,
+  "omrade": {
+   "Helse og omsorg": 25
+  },
+  "eks": [
+   "Helgestillinger til Hjemmetjenesten avd. Kjerrheia, Ytre- og",
+   "Vil du være med å utvikle fremtidens pleie og omsorgstjenest",
+   "Spesialsykepleier/spesialvernepleier - Team Lavterskel, Komp"
+  ]
+ },
+ "Administrerende direktører": {
+  "n": 25,
+  "omrade": {
+   "Håndverk, bygg og industri": 1,
+   "Konsulent og rådgivning": 21,
+   "Helse og omsorg": 1,
+   "Data og analyse": 1,
+   "Markedsføring og kommunikasjon": 1
+  },
+  "eks": [
+   "Vil du lede etableringen av Götenehus i Norge?",
+   "Vil du ta Blue Lice fra pilotleveranser til industriell skal",
+   "Vil du lede og videreutvikle CSP Engro?"
+  ]
+ },
+ "Regnskapsførere": {
+  "n": 24,
+  "omrade": {
+   "Økonomi og finans": 24
+  },
+  "eks": [
+   "Bli med og regn hjem fremtidens prosjekter",
+   "Økonomimedarbeider / regnskapsfører – nyutdannet eller erfar",
+   "Oppdragsansvarlig regnskapsfører - S.A.M TAX A/S - Oslo/hjem"
+  ]
+ },
+ "Bussjåfører og trikkeførere": {
+  "n": 24,
+  "omrade": {
+   "Logistikk og transport": 24
+  },
+  "eks": [
+   "Har du en drøm om å kjøre buss, men mangler førerkort kl. D?",
+   "Bussjåfør i Firda Billag Buss",
+   "Bussjåfør i Hardanger/Voss"
+  ]
+ },
+ "Lektorer mv. (videregående skole);": {
+  "n": 24,
+  "omrade": {
+   "Undervisning og barnehage": 23,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Tilkallingsvikarer skoleåret 2026/2027",
+   "Tilkallingsvikar fellesfag og programfag - skoleåret 2026-27",
+   "Tilkallingsvikar i språk- og samfunnsfag"
+  ]
+ },
+ "Kuldemontører mv.": {
+  "n": 24,
+  "omrade": {
+   "Håndverk, bygg og industri": 22,
+   "Ingeniør og teknikk": 2
+  },
+  "eks": [
+   "Skilled Plate Workers (Platers) – Long-Term Projects in Norw",
+   "Ventilasjonsmontør/ Blikkenslager",
+   "Montør / servicereparatør"
+  ]
+ },
+ "Resepsjonister (ekskl. hotell)": {
+  "n": 24,
+  "omrade": {
+   "Kontor, HR og administrasjon": 23,
+   "Markedsføring og kommunikasjon": 1
+  },
+  "eks": [
+   "Bli kundemottaker hos Sommerseth AS i Narvik",
+   "Medarbeider bookingteam – fleksibel deltidsjobb",
+   "Vi søker kundemottaker i 100% stilling hos Eide & Co As (Mek"
+  ]
+ },
+ "Varehandelssjefer": {
+  "n": 24,
+  "omrade": {
+   "Salg og kundeservice": 23,
+   "Konsulent og rådgivning": 1
+  },
+  "eks": [
+   "Butikkleder med sans for bakst og service - Nardocenter",
+   "Vil du overta en etablert kundeportefølje og skape vekst i e",
+   "Vil du lede og videreutvikle CSP Engro?"
+  ]
+ },
+ "Natur og miljø / Jordbruk og dyrehold": {
+  "n": 24,
+  "omrade": {
+   "Natur og miljø": 21,
+   "Ingeniør og teknikk": 1,
+   "Økonomi og finans": 2
+  },
+  "eks": [
+   "Landbruksvikar i Ål og Hol",
+   "100% stilling som avløser i Søndre Meløy",
+   "Gårdsarbeider søkes – variert heltidsstilling innen husdyrpr"
+  ]
+ },
+ "Andre juridiske yrker": {
+  "n": 24,
+  "omrade": {
+   "Jus": 21,
+   "Ingeniør og teknikk": 1,
+   "Digitalisering og produkt": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Juridisk rådgiver/saksbehandler i 50 - 100% stilling",
+   "Juridisk rådgiver/saksbehandler i 50 - 100% stilling",
+   "We are seeking a Sub-Contract Manager!"
+  ]
+ },
+ "Reiseliv og mat / Baker og konditor": {
+  "n": 23,
+  "omrade": {
+   "Service, mat og reiseliv": 22,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Baker til næringsmiddelproduksjon!",
+   "Baker - Bakeriet i  Å",
+   "Erfaren baker søkes til håndverksbakeri i Åsane"
+  ]
+ },
+ "Bakere, konditorer mv.": {
+  "n": 23,
+  "omrade": {
+   "Service, mat og reiseliv": 22,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Baker til næringsmiddelproduksjon!",
+   "Baker - Bakeriet i  Å",
+   "Erfaren baker søkes til håndverksbakeri i Åsane"
+  ]
+ },
+ "Bygg og anlegg / Arbeidsleder, bygg og anlegg": {
+  "n": 23,
+  "omrade": {
+   "Håndverk, bygg og industri": 22,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Vil du lede etableringen av Götenehus i Norge?",
+   "Formann",
+   "Arbeidende bas – tømrer"
+  ]
+ },
+ "Rådgivere/forskere, samfunnsøkonomi": {
+  "n": 23,
+  "omrade": {
+   "Kontor, HR og administrasjon": 3,
+   "Økonomi og finans": 15,
+   "Jus": 1,
+   "Undervisning og barnehage": 1,
+   "IT og utvikling": 1,
+   "Data og analyse": 1,
+   "Digitalisering og produkt": 1
+  },
+  "eks": [
+   "Lederstøtte Tilrettelagte tjenester sør",
+   "Vil du jobbe i skjæringspunktet mellom pensjonsfag, analyse ",
+   "Samfunnsøkonom"
+  ]
+ },
+ "Håndverkere / Betongfagarbeider": {
+  "n": 22,
+  "omrade": {
+   "Håndverk, bygg og industri": 21,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Betongarbeider",
+   "Experienced concrete workers",
+   "Erfaren betongarbeider – fast jobb i solid og voksende entre"
+  ]
+ },
+ "Lagermedarbeidere og materialforvaltere": {
+  "n": 22,
+  "omrade": {
+   "Logistikk og transport": 22
+  },
+  "eks": [
+   "Tilkallingsvikarar i grunnskule og vaksenopplæring",
+   "Vi søker en motivert lagermedarbeider!",
+   "Er du klar for nye utfordringer i et unikt fagmiljø?"
+  ]
+ },
+ "Finans- og investeringsrådgivere": {
+  "n": 22,
+  "omrade": {
+   "Økonomi og finans": 22
+  },
+  "eks": [
+   "Strategy- \\& Business Controller",
+   "PhD Candidate Distributed Value-stacking Flexibility for Eff",
+   "Prosjektøkonom"
+  ]
+ },
+ "Gulv- og flisleggere": {
+  "n": 21,
+  "omrade": {
+   "Håndverk, bygg og industri": 20,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Looking for Skilled Tilers Who Take Pride in Quality Work",
+   "Flisleggere søkes! /  Tilers Wanted!",
+   "Er du best på bad? Da er det deg vi vil snakke med!"
+  ]
+ },
+ "Vektere": {
+  "n": 21,
+  "omrade": {
+   "Sikkerhet og beredskap": 21
+  },
+  "eks": [
+   "VI SØKER FLERE VEKTERE!",
+   "Bli en del av Night & Day Security!",
+   "Sommerjobb 2027 – Vi søker festivalvektere!"
+  ]
+ },
+ "Kultur og kreative yrker / Sport og idrett": {
+  "n": 20,
+  "omrade": {
+   "Design, kultur og media": 20
+  },
+  "eks": [
+   "PT/instruktør søkes til helgejobb – Grimstad og Arendal",
+   "Padel City Ryen søker padelcoach",
+   "Personal Trainers Wanted Across Norway"
+  ]
+ },
+ "Saksbehandlere innen sosiale ytelser": {
+  "n": 20,
+  "omrade": {
+   "Helse og omsorg": 2,
+   "Kontor, HR og administrasjon": 16,
+   "Markedsføring og kommunikasjon": 1,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Tilkallingsvikarer - helse og omsorgstjenester - fagarbeider",
+   "Erfaren NAV-saksbehandler til oppdrag",
+   "Er du vår nye jobbspesialist i Arbeid med støtte?"
+  ]
+ },
+ "Regnskapsmedarbeidere": {
+  "n": 20,
+  "omrade": {
+   "Økonomi og finans": 20
+  },
+  "eks": [
+   "Dyktig Regnskapsfører - CostController.",
+   "HCP Norge AS søker en strukturert og engasjert regnskapsmeda",
+   "Har du erfaring med fakturering og regnskap, og ønsker å job"
+  ]
+ },
+ "Brannkonstabler": {
+  "n": 20,
+  "omrade": {
+   "Sikkerhet og beredskap": 20
+  },
+  "eks": [
+   "Brannrådgiver søkes",
+   "Vil du ta en sentral rolle i å utvikle mennesker, kultur og ",
+   "Vil du utgjøre en forskjell når det virkelig gjelder?"
+  ]
+ },
+ "Journalister": {
+  "n": 20,
+  "omrade": {
+   "Markedsføring og kommunikasjon": 19,
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Forsvarets forum søker vernepliktige journalister",
+   "Sommervikarer til Tek.no, VG forbruker og Dine penger",
+   "Sommervikarer TV 2 Nyhetene"
+  ]
+ },
+ "Innkjøpere": {
+  "n": 20,
+  "omrade": {
+   "Salg og kundeservice": 13,
+   "IT og utvikling": 2,
+   "Kontor, HR og administrasjon": 3,
+   "Økonomi og finans": 1,
+   "Jus": 1
+  },
+  "eks": [
+   "Innkjøper",
+   "Vil du jobbe tett på produksjonsmiljøene og bidra til å vide",
+   "Er du vår nye innkjøper?"
+  ]
+ },
+ "Helse og sosial / Helse- og miljørådgivere": {
+  "n": 20,
+  "omrade": {
+   "Helse og omsorg": 18,
+   "Digitalisering og produkt": 1,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Folkehelserådgiver",
+   "Beredskapskoordinator",
+   "Rådgjevar eHelse IKT Nordfjord"
+  ]
+ },
+ "Informasjonsrådgivere": {
+  "n": 20,
+  "omrade": {
+   "Kontor, HR og administrasjon": 1,
+   "Markedsføring og kommunikasjon": 15,
+   "Digitalisering og produkt": 1,
+   "IT og utvikling": 2,
+   "Design, kultur og media": 1
+  },
+  "eks": [
+   "Arkivar/informasjonsforvalter",
+   "Kommunikasjonsrådgiver",
+   "Kommunikasjonsrådgiver med ansvar for foreldrehverdag.no"
+  ]
+ },
+ "Bartendere": {
+  "n": 19,
+  "omrade": {
+   "Service, mat og reiseliv": 18,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "BARTENDER / SERVITØR",
+   "Barista/bobarista søkes hos Maneki",
+   "Bartendere over 20 år i tilkallings stilling"
+  ]
+ },
+ "Spesiallærere/spesialpedagoger": {
+  "n": 19,
+  "omrade": {
+   "Undervisning og barnehage": 18,
+   "Salg og kundeservice": 1
+  },
+  "eks": [
+   "Tegnspråklærer",
+   "Tegnspråklærer",
+   "Utfører av spesialpedagogisk hjelp"
+  ]
+ },
+ "Sjefssekretærer": {
+  "n": 19,
+  "omrade": {
+   "Kontor, HR og administrasjon": 18,
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "Kraftmuseet søkjer administrasjonskonsulent",
+   "Administrasjon, spesialkonsulent",
+   "Administrasjonskonsulent i beredskapsavdelingen"
+  ]
+ },
+ "Renovasjonsarbeidere": {
+  "n": 18,
+  "omrade": {
+   "Service, mat og reiseliv": 18
+  },
+  "eks": [
+   "Lastebilsjåfører søkes til oppdrag med slamsuger",
+   "Ung og kreativ kvinne ønsker fleksible assistenter som kan s",
+   "Trives du med praktisk arbeid i et industrielt miljø?"
+  ]
+ },
+ "Kontor og økonomi / Megling": {
+  "n": 18,
+  "omrade": {
+   "Salg og kundeservice": 14,
+   "Markedsføring og kommunikasjon": 3,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Salgskonsulent B2B – Bli med på veksten hos Riktig Renhold A",
+   "Salgsrådgiver digital markedsføring – Bergen og omegn | Prov",
+   "Salgskonsulent B2B"
+  ]
+ },
+ "Laste- og lossearbeidere": {
+  "n": 18,
+  "omrade": {
+   "Logistikk og transport": 18
+  },
+  "eks": [
+   "Liker du fysisk aktivitet og ønsker en fleksibel deltidsstil",
+   "Liker du fysisk aktivitet og ønsker en fleksibel jobb med go",
+   "Experienced movers wanted! Apply now"
+  ]
+ },
+ "Betongarbeidere": {
+  "n": 17,
+  "omrade": {
+   "Håndverk, bygg og industri": 17
+  },
+  "eks": [
+   "Betongarbeider",
+   "Experienced concrete workers",
+   "Erfaren betongarbeider – fast jobb i solid og voksende entre"
+  ]
+ },
+ "Reiseledere og guider": {
+  "n": 17,
+  "omrade": {
+   "Service, mat og reiseliv": 17
+  },
+  "eks": [
+   "Kayak Guide – Summer in Reine, Lofoten",
+   "Vinterguide – Skiinstruktør, topptur og truger | Winter Guid",
+   "BERGEN - Tour Guides Season 2027"
+  ]
+ },
+ "Kultur og kreative yrker / Musikk/lyd, foto og video": {
+  "n": 17,
+  "omrade": {
+   "Design, kultur og media": 14,
+   "Helse og omsorg": 1,
+   "Håndverk, bygg og industri": 1,
+   "Markedsføring og kommunikasjon": 1
+  },
+  "eks": [
+   "Fotograf (Frilanser)",
+   "100% vikariat som kantor/kyrkjemusikar i Sauda",
+   "Organist - 60 % fast stilling"
+  ]
+ },
+ "Helse og sosial / Audiografer og logopeder": {
+  "n": 17,
+  "omrade": {
+   "Helse og omsorg": 17
+  },
+  "eks": [
+   "Logoped, 100% fast",
+   "Logoped - Stemmelogoped",
+   "Audiograf i ØNH avtalepraksis, fast stilling."
+  ]
+ },
+ "Restaurantsjefer": {
+  "n": 17,
+  "omrade": {
+   "Økonomi og finans": 1,
+   "Service, mat og reiseliv": 15,
+   "Konsulent og rådgivning": 1
+  },
+  "eks": [
+   "Serveringsansvarlig – 516 000 kr i årslønn og gode arbeidsti",
+   "Skiftleder",
+   "Sous Chef - Olivia Solsiden in Trondheim"
+  ]
+ },
+ "Helse- og miljørådgivere": {
+  "n": 17,
+  "omrade": {
+   "Helse og omsorg": 16,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Folkehelserådgiver",
+   "Beredskapskoordinator",
+   "Rådgjevar eHelse IKT Nordfjord"
+  ]
+ },
+ "Taktekkere": {
+  "n": 16,
+  "omrade": {
+   "Håndverk, bygg og industri": 16
+  },
+  "eks": [
+   "Stavangers råeste utsikt? Takbytte søker taktekkere!",
+   "Norges råeste taktekker",
+   "Gira på Bergens råeste kontorutsikt? Takbytte søker taktekke"
+  ]
+ },
+ "Tele- og IKT-installatører": {
+  "n": 16,
+  "omrade": {
+   "Håndverk, bygg og industri": 13,
+   "Markedsføring og kommunikasjon": 3
+  },
+  "eks": [
+   "Branntekniker",
+   "Reparasjon av mobiltelefon - SERVICEELEKTRONIKER",
+   "Service elektrikere og baser innen næring søkes!"
+  ]
+ },
+ "Bygg og anlegg / Hjelpearbeider Bygg og anlegg": {
+  "n": 16,
+  "omrade": {
+   "Håndverk, bygg og industri": 16
+  },
+  "eks": [
+   "Fagperson i glassfaget",
+   "Hjelpearbeider - Fuging - Sesong",
+   "Sommerjobb 2027 – Bygg – Region Øst"
+  ]
+ },
+ "Sveisere": {
+  "n": 16,
+  "omrade": {
+   "Håndverk, bygg og industri": 15,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "flange operator/ flenseoperatør",
+   "Er du en dyktig sveiser?",
+   "Aluminiumssveiser med erfaring fra båtbygging – bli med på v"
+  ]
+ },
+ "Dekksoffiserer og loser": {
+  "n": 16,
+  "omrade": {
+   "Logistikk og transport": 16
+  },
+  "eks": [
+   "Tilkallingsvikar som skipsfører, maskinist, motormann og mat",
+   "D5 skipsfører søkes til sporadisk og sessongbasert drift av ",
+   "Kaptein Geiranger Fjordservice AS"
+  ]
+ },
+ "Transport og lager / Truckfører": {
+  "n": 16,
+  "omrade": {
+   "Håndverk, bygg og industri": 3,
+   "Logistikk og transport": 13
+  },
+  "eks": [
+   "Forklift-driver/Production worker, with English and one of R",
+   "Lagermedarbeider 100% vikariat",
+   "Lagermedarbeidere med T1 - T4"
+  ]
+ },
+ "Truckførere": {
+  "n": 16,
+  "omrade": {
+   "Håndverk, bygg og industri": 3,
+   "Logistikk og transport": 13
+  },
+  "eks": [
+   "Forklift-driver/Production worker, with English and one of R",
+   "Lagermedarbeider 100% vikariat",
+   "Lagermedarbeidere med T1 - T4"
+  ]
+ },
+ "Driftsteknikere, IKT": {
+  "n": 16,
+  "omrade": {
+   "IT og utvikling": 12,
+   "Digitalisering og produkt": 1,
+   "Håndverk, bygg og industri": 3
+  },
+  "eks": [
+   "Trainee i Vefsn kommune",
+   "Kurssenter - digital kursutvikling og produksjon av læringsm",
+   "Technical Consultant - Electrical and IT Expertise - Oslo"
+  ]
+ },
+ "Salg og service / Eiendomsmegler": {
+  "n": 16,
+  "omrade": {
+   "Salg og kundeservice": 10,
+   "IT og utvikling": 1,
+   "Økonomi og finans": 2,
+   "Ingeniør og teknikk": 3
+  },
+  "eks": [
+   "ABChus søker boligkonsulent i Bergen",
+   "Vi søker Eiendomsmegler / Eiendomsmegler fullmektig",
+   "Eiendomsforvalter"
+  ]
+ },
+ "Andre lærere": {
+  "n": 16,
+  "omrade": {
+   "Undervisning og barnehage": 13,
+   "IT og utvikling": 2,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Instruktør etterretningsfag",
+   "Fagutvikler innen kirurgi/ortopedi",
+   "Privatlærer i matematikk og realfag (deltid, frilans)"
+  ]
+ },
+ "Industri og produksjon / Arbeidsleder, industri": {
+  "n": 16,
+  "omrade": {
+   "Håndverk, bygg og industri": 16
+  },
+  "eks": [
+   "CTO for interimoppdrag - bli en del av vår kandidatportefølj",
+   "Ønsker du å holde hjulene i gang på en av Norges mest spenne",
+   "Viken Bobil søker verksted ansvarlig - bli en del av vårt te"
+  ]
+ },
+ "Ledere av helsetjenester": {
+  "n": 16,
+  "omrade": {
+   "Helse og omsorg": 16
+  },
+  "eks": [
+   "Vil du være med å utvikle fremtidens pleie og omsorgstjenest",
+   "Spesialsykepleier/spesialvernepleier - Team Lavterskel, Komp",
+   "Vil du lede og utvikle framtidens omsorgstjenester i Flå kom"
+  ]
+ },
+ "Bibliotekarer og andre informasjonsarbeidere": {
+  "n": 16,
+  "omrade": {
+   "Kontor, HR og administrasjon": 14,
+   "IT og utvikling": 1,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "50% stilling som bibliotekmedarbeidar / konsulent ved Ullens",
+   "Barne- og ungdomsbibliotekar",
+   "Erfaring som dokumentkontroller?"
+  ]
+ },
+ "Maskiningeniører": {
+  "n": 15,
+  "omrade": {
+   "Ingeniør og teknikk": 14,
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Vil du være med å utvikle teknologi som driver den grønne om",
+   "Mekanisk ingeniør søkes til spennende industrimiljø",
+   "Vil du være med på industrieventyret på Notodden?"
+  ]
+ },
+ "Helse og sosial / Optiker": {
+  "n": 15,
+  "omrade": {
+   "Helse og omsorg": 15
+  },
+  "eks": [
+   "Eventyrlysten optiker søkes til Kirkenes!",
+   "Vil du gjøre en forskjell for folks syn? Bli optiker hos oss",
+   "Optiker fra hjemmekontoret? Bli med på Brillelands digitale "
+  ]
+ },
+ "Optikere": {
+  "n": 15,
+  "omrade": {
+   "Helse og omsorg": 15
+  },
+  "eks": [
+   "Eventyrlysten optiker søkes til Kirkenes!",
+   "Vil du gjøre en forskjell for folks syn? Bli optiker hos oss",
+   "Optiker fra hjemmekontoret? Bli med på Brillelands digitale "
+  ]
+ },
+ "Veterinærer": {
+  "n": 15,
+  "omrade": {
+   "Helse og omsorg": 15
+  },
+  "eks": [
+   "Veterinær søkes til ekstrajobb",
+   "Evidensia Eiker Dyreklinikk søker Veterinær i 100% svangersk",
+   "Veterinær søkes til vikariat ved AniCura Hafrsfjord Smådyrkl"
+  ]
+ },
+ "Handels- og skipsmeglere": {
+  "n": 15,
+  "omrade": {
+   "Salg og kundeservice": 12,
+   "Markedsføring og kommunikasjon": 3
+  },
+  "eks": [
+   "Salgskonsulent B2B – Bli med på veksten hos Riktig Renhold A",
+   "Salgsrådgiver digital markedsføring – Bergen og omegn | Prov",
+   "Salgskonsulent B2B"
+  ]
+ },
+ "Renholdere i private hjem": {
+  "n": 15,
+  "omrade": {
+   "Service, mat og reiseliv": 12,
+   "Helse og omsorg": 2,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Vi søker etter servicemedarbeider- renholder.",
+   "50% - Renholdsmedarbeider Sauda",
+   "Renholdsmedarbeider (tilkalling)"
+  ]
+ },
+ "Audiografer og logopeder": {
+  "n": 15,
+  "omrade": {
+   "Helse og omsorg": 15
+  },
+  "eks": [
+   "Logoped, 100% fast",
+   "Logoped - Stemmelogoped",
+   "Audiograf i ØNH avtalepraksis, fast stilling."
+  ]
+ },
+ "Sivilingeniører (elektronikk);": {
+  "n": 15,
+  "omrade": {
+   "Ingeniør og teknikk": 7,
+   "Håndverk, bygg og industri": 1,
+   "IT og utvikling": 6,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "Electronics Engineer",
+   "Forward Deployed Engineer",
+   "Forskningstekniker, overvintringsteamet i Antarktis 2027-202"
+  ]
+ },
+ "Telefon- og nettselgere": {
+  "n": 15,
+  "omrade": {
+   "Salg og kundeservice": 14,
+   "Markedsføring og kommunikasjon": 1
+  },
+  "eks": [
+   "Telefonselger – Allente TV",
+   "🚀Liker du kundekontakt og rådgivning? Jobb med Telenors bed",
+   "Salgskonsulent – Vil du tjene over 50.000kr/mnd?"
+  ]
+ },
+ "Andre sivilingeniører (unntatt elektroteknologi);": {
+  "n": 15,
+  "omrade": {
+   "Ingeniør og teknikk": 14,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Forsker i elektrokjemisk batteridegradering",
+   "Researcher in Socio-Technical Fraud Systems",
+   "Prosjektingeniør"
+  ]
+ },
+ "Revisorer og regnskapsrådgivere": {
+  "n": 15,
+  "omrade": {
+   "Økonomi og finans": 14,
+   "Digitalisering og produkt": 1
+  },
+  "eks": [
+   "Revisor – finansiell revisjon i kommunal sektor – Stryn elle",
+   "Financial Controller - Den Franske skolen i Oslo",
+   "Vil du bygge tollkompetanse og bidra til trygg internasjonal"
+  ]
+ },
+ "Natur og miljø / Biologer, zoologer, botanikere": {
+  "n": 15,
+  "omrade": {
+   "Ingeniør og teknikk": 12,
+   "Kontor, HR og administrasjon": 2,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "SalMar Farming AS søker Trainee genetikk",
+   "Bioingeniør - Patologi",
+   "Koordinator for vannområde Jæren - vikariat"
+  ]
+ },
+ "Arbeidsleder, bygg og anlegg": {
+  "n": 15,
+  "omrade": {
+   "Håndverk, bygg og industri": 15
+  },
+  "eks": [
+   "Formann",
+   "Arbeidende bas – tømrer",
+   "Vil du ha ansvar og stor frihet der bygget reiser seg?"
+  ]
+ },
+ "Sports- og aktivitetsinstruktører": {
+  "n": 14,
+  "omrade": {
+   "Design, kultur og media": 14
+  },
+  "eks": [
+   "PT/instruktør søkes til helgejobb – Grimstad og Arendal",
+   "Personal Trainers Wanted Across Norway",
+   "Midt-Telemark Turn søker trenere"
+  ]
+ },
+ "Murere": {
+  "n": 14,
+  "omrade": {
+   "Håndverk, bygg og industri": 14
+  },
+  "eks": [
+   "Murere 2026 til Trondheim",
+   "Bergen Mur & Puss AS søker to murere/flisleggere i 100 % sti",
+   "Vi søker dyktig murer med fagbrev i Oslo."
+  ]
+ },
+ "Andre sikkerhetsarbeidere": {
+  "n": 14,
+  "omrade": {
+   "Sikkerhet og beredskap": 12,
+   "Økonomi og finans": 1,
+   "Jus": 1
+  },
+  "eks": [
+   "Vil Du Jobbe som ordensvakt i Oslo? Vi Har de Mest Spennende",
+   "Tilkallingsvikar badevert i Vennesla svømmehall",
+   "VAKT"
+  ]
+ },
+ "Industri og produksjon / Olje, gass og bergverk": {
+  "n": 14,
+  "omrade": {
+   "IT og utvikling": 1,
+   "Ingeniør og teknikk": 11,
+   "Håndverk, bygg og industri": 2
+  },
+  "eks": [
+   "Summer Internship 2027 - bruk kunnskapen din til å løse utfo",
+   "Product Lifecycle Management Engineer- Sandvika",
+   "Vil du kombinere operativt arbeid med en leadrolle innen pip"
+  ]
+ },
+ "Lagermedarbeidere og material-forvaltere": {
+  "n": 14,
+  "omrade": {
+   "Logistikk og transport": 9,
+   "Service, mat og reiseliv": 1,
+   "Kontor, HR og administrasjon": 1,
+   "Helse og omsorg": 2,
+   "Sikkerhet og beredskap": 1
+  },
+  "eks": [
+   "Logistikk- og lagermedarbeider – bli med på laget på Helgela",
+   "Vi trenger flere hjelpearbeidere i Bergen",
+   "Vi søker nye driftsmedarbeidere til vårt sentrallager på Lil"
+  ]
+ },
+ "Transportfunksjonærer": {
+  "n": 14,
+  "omrade": {
+   "Service, mat og reiseliv": 2,
+   "Logistikk og transport": 10,
+   "Helse og omsorg": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Flyekspeditør - deltid",
+   "Saksarbeidar dispensasjonar spesialtransport i Tromsø",
+   "Salgs- og servicemedarbeider"
+  ]
+ },
+ "Arealplanleggere": {
+  "n": 14,
+  "omrade": {
+   "Ingeniør og teknikk": 13,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "Byplanlegger i seksjon Private planer (1 fast stilling og 1 ",
+   "Har du oversikt når det skjer mye på én gang?",
+   "Grunnerverver"
+  ]
+ },
+ "Organisasjonsrådgivere mv.": {
+  "n": 14,
+  "omrade": {
+   "Kontor, HR og administrasjon": 10,
+   "Økonomi og finans": 1,
+   "IT og utvikling": 3
+  },
+  "eks": [
+   "Normisjon søker\nUtsending til Bangladesh",
+   "Programkoordinator - avdeling Operahøgskolen",
+   "Studieadministrativ medarbeider"
+  ]
+ },
+ "Sivilingeniører (bygg og anlegg);": {
+  "n": 13,
+  "omrade": {
+   "Ingeniør og teknikk": 13
+  },
+  "eks": [
+   "Summer Internship 2027",
+   "Har du interesse for anleggsbransjen og ambisjoner om å bli ",
+   "Rådgiver byggesak"
+  ]
+ },
+ "Dirigenter, komponister, musikere og sangere": {
+  "n": 13,
+  "omrade": {
+   "Design, kultur og media": 13
+  },
+  "eks": [
+   "100% vikariat som kantor/kyrkjemusikar i Sauda",
+   "Organist - 60 % fast stilling",
+   "ORGANIST/KIRKEMUSIKER 70 % fast stilling i Hemsedal sokn"
+  ]
+ },
+ "Arbeidsformidlere": {
+  "n": 13,
+  "omrade": {
+   "Kontor, HR og administrasjon": 10,
+   "Markedsføring og kommunikasjon": 3
+  },
+  "eks": [
+   "Vil du bli en del av vårt team?",
+   "Jobbspesialist i Fønix",
+   "Årets jobbmulighet i Vadsø? Store ord, men vi har store ambi"
+  ]
+ },
+ "Lønningsmedarbeidere": {
+  "n": 13,
+  "omrade": {
+   "Økonomi og finans": 13
+  },
+  "eks": [
+   "Har du erfaring med lønn og sykefravær?",
+   "Saksbehandler lønn/sykepengerefusjon",
+   "Vil du være med på å utvikle lønnsprosessen A-Å?"
+  ]
+ },
+ "Ledere av logistikk og transport mv.": {
+  "n": 13,
+  "omrade": {
+   "Logistikk og transport": 10,
+   "Ingeniør og teknikk": 1,
+   "Økonomi og finans": 1,
+   "Sikkerhet og beredskap": 1
+  },
+  "eks": [
+   "Er du vår nye Supply Chain Manager?",
+   "Innkjøpsansvarlig / Supply Chain Manager",
+   "Commissioning Manager"
+  ]
+ },
+ "Industri og produksjon / Tekstil og presisjonsarbeid": {
+  "n": 13,
+  "omrade": {
+   "Håndverk, bygg og industri": 10,
+   "IT og utvikling": 1,
+   "Helse og omsorg": 2
+  },
+  "eks": [
+   "Assistent/ Fagarbeidar",
+   "Har du erfaring med industriell søm? Vi vil høre fra deg!",
+   "Ferievikar Fellesvaskeriet"
+  ]
+ },
+ "Natur og miljø / Miljøvern": {
+  "n": 13,
+  "omrade": {
+   "Ingeniør og teknikk": 3,
+   "Helse og omsorg": 3,
+   "Konsulent og rådgivning": 1,
+   "Kontor, HR og administrasjon": 1,
+   "Natur og miljø": 4,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "Trainee",
+   "Biologisk rådgiver",
+   "Miljørettleiar/fagarbeidar"
+  ]
+ },
+ "Sikkerhet og beredskap / Forsvar/militære": {
+  "n": 13,
+  "omrade": {
+   "Sikkerhet og beredskap": 10,
+   "Kontor, HR og administrasjon": 1,
+   "Ingeniør og teknikk": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Er du interessert i å jobbe som stabsoffiser innen K2IS i Fo",
+   "Vil du jobbe som vakthavende offiser hos oss?",
+   "Vil du jobbe som stabsoffiser hos oss?"
+  ]
+ },
+ "Revisorer, regnskapsrådgivere": {
+  "n": 12,
+  "omrade": {
+   "Økonomi og finans": 11,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Trainee i NAV Økonomi Stønad",
+   "Saksbehandler lønn/sykepengerefusjon",
+   "Trainee i kommunen - bli med og utvikle Ryfylke!"
+  ]
+ },
+ "Andre salgsmedarbeidere": {
+  "n": 12,
+  "omrade": {
+   "Salg og kundeservice": 10,
+   "Kontor, HR og administrasjon": 2
+  },
+  "eks": [
+   "Varmepumpe Energy AS søker Selger / Rådgiver - Østfold",
+   "Sikkerhetsrådgiver – Er du en selger som vil lykkes?",
+   "Har du energi, arbeidsvilje og førerkort?"
+  ]
+ },
+ "Overflatebehandlere og lakkerere": {
+  "n": 12,
+  "omrade": {
+   "Håndverk, bygg og industri": 12
+  },
+  "eks": [
+   "Selvstendig billakkerer",
+   "Bergen Smartrepair AS / Hiring an Automotive Painter",
+   "pipefitters with tubing"
+  ]
+ },
+ "Energimontører": {
+  "n": 12,
+  "omrade": {
+   "Håndverk, bygg og industri": 12
+  },
+  "eks": [
+   "I Sygnir jobbar du med det som betyr noko, kvar dag!",
+   "I Sygnir jobbar du med det som betyr noko, kvar dag!",
+   "Energimontør Sandnessjøen"
+  ]
+ },
+ "Natur og miljø / Naturvitenskapelige yrker": {
+  "n": 12,
+  "omrade": {
+   "Ingeniør og teknikk": 12
+  },
+  "eks": [
+   "Personell til de meteorologiske stasjoner på Jan Mayen, Bjør",
+   "Sommerstudenter innen klima- og energiomstilling",
+   "Rådgiver innen klima og miljø"
+  ]
+ },
+ "Dekks- og maskinmannskap (skip)": {
+  "n": 12,
+  "omrade": {
+   "Logistikk og transport": 12
+  },
+  "eks": [
+   "Maskinpasser - lettmatros Geiranger Fjordservice AS",
+   "Lettmatros Geiranger Fjordservice AS",
+   "Matros"
+  ]
+ },
+ "Salgskonsulenter innen tekniske og medisinske produkter": {
+  "n": 12,
+  "omrade": {
+   "Salg og kundeservice": 11,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Vil du løse kundenes tekniske utfordringer, ikke bare selge ",
+   "Account Executive (Oslo)",
+   "Account Executive"
+  ]
+ },
+ "Arkivarer og kuratorer": {
+  "n": 12,
+  "omrade": {
+   "Markedsføring og kommunikasjon": 1,
+   "Kontor, HR og administrasjon": 10,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Vil du være med og sikre våre militære kommunikasjonssysteme",
+   "Arkivar/informasjonsforvalter",
+   "Innsynsansvarlig"
+  ]
+ },
+ "Malere og byggtapetserere": {
+  "n": 11,
+  "omrade": {
+   "Håndverk, bygg og industri": 11
+  },
+  "eks": [
+   "Erfarne malere 2026 !",
+   "Til deg som er Maler, Gulvlegger eller Industrigulvlegger",
+   "Til deg som er Maler, Gulvlegger eller Industrigulvlegger"
+  ]
+ },
+ "Tannpleier": {
+  "n": 11,
+  "omrade": {
+   "Helse og omsorg": 11
+  },
+  "eks": [
+   "Tannpleier søkes til Kongsberg og Hvittingfoss – oppstart hø",
+   "Tannpleier",
+   "Tannpleier ved Byåsen tannklinikk"
+  ]
+ },
+ "Spesiallærere / spesialpedagoger": {
+  "n": 11,
+  "omrade": {
+   "Undervisning og barnehage": 10,
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "Universitetslektor/førstelektor i spesialpedagogikk",
+   "Teiknspråkspedagog",
+   "Lærer / spesialpedagog"
+  ]
+ },
+ "Vaktmestre": {
+  "n": 11,
+  "omrade": {
+   "Håndverk, bygg og industri": 8,
+   "Ingeniør og teknikk": 3
+  },
+  "eks": [
+   "Driftstekniker til 5 stjerners hotell i Oslo sentrum",
+   "Driftsansvarlig skole og nærmiljø",
+   "Janitor"
+  ]
+ },
+ "Verktøymakere, låsesmeder mv.": {
+  "n": 11,
+  "omrade": {
+   "Håndverk, bygg og industri": 11
+  },
+  "eks": [
+   "Vi søker CNC-operatører med erfaring innen gjengebearbeiding",
+   "Vi søker CNC operatører!",
+   "CNC- Operatør"
+  ]
+ },
+ "Systemadministratorer": {
+  "n": 11,
+  "omrade": {
+   "IT og utvikling": 10,
+   "Digitalisering og produkt": 1
+  },
+  "eks": [
+   "Ønsker du å bidra innenfor systematisering og kontroll av vå",
+   "Systemforvalter - vikariat",
+   "Produkteier for fellesløsninger i Digdir"
+  ]
+ },
+ "Kultur og kreative yrker / Design, grafisk arbeid og illustrasjon": {
+  "n": 10,
+  "omrade": {
+   "Design, kultur og media": 8,
+   "Ingeniør og teknikk": 2
+  },
+  "eks": [
+   "Vi ansetter i produksjon og montering",
+   "Interiørdesigner med salgsteft – Møbelringen Skien",
+   "Visual Merchandiser"
+  ]
+ },
+ "Andre hjelpearbeidere": {
+  "n": 10,
+  "omrade": {
+   "Håndverk, bygg og industri": 9,
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "Eksamensvakt",
+   "Produksjonsmedarbeider  søkes til teamet vårt –",
+   "Sommerjobb 2027 – Bygg – Region Øst"
+  ]
+ },
+ "Elkraftingeniører": {
+  "n": 10,
+  "omrade": {
+   "Håndverk, bygg og industri": 2,
+   "Ingeniør og teknikk": 7,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Elektrokontrollør/IKE-tekniker søkes til spennende stilling ",
+   "Electrical Shift Technician",
+   "Fagarbeider elektro"
+  ]
+ },
+ "IT / Interaksjonsdesign": {
+  "n": 10,
+  "omrade": {
+   "Digitalisering og produkt": 4,
+   "Design, kultur og media": 4,
+   "IT og utvikling": 1,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "UX Designer in Growth team",
+   "Designer",
+   "NTBs bildebyrå søker visuell rådgiver"
+  ]
+ },
+ "Reisebyråmedarbeidere mv.": {
+  "n": 10,
+  "omrade": {
+   "Service, mat og reiseliv": 9,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Livsstilsjobb på hotell 8770 Træna",
+   "Flyekspeditør - deltid",
+   "Flyekspeditør - deltid"
+  ]
+ },
+ "Biologer, botanikere, zoologer mv.": {
+  "n": 10,
+  "omrade": {
+   "Ingeniør og teknikk": 9,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "SalMar Farming AS søker Trainee genetikk",
+   "Bioingeniør - Patologi",
+   "Biologisk rådgiver"
+  ]
+ },
+ "Sivilingeniører (elektronikk)": {
+  "n": 10,
+  "omrade": {
+   "Ingeniør og teknikk": 9,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Join NordicNeuroLab in developing electronics for the iMRI e",
+   "Måletekniker -- Feltmåling av industriutslipp",
+   "Teknisk prosjektkoordinator EloCare radarteknologi"
+  ]
+ },
+ "Transport og lager / Speditør og befrakter": {
+  "n": 10,
+  "omrade": {
+   "Logistikk og transport": 7,
+   "Markedsføring og kommunikasjon": 2,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Befrakter - NSK Transport - Bodø",
+   "Vi søker avis- og pakkebud på Røros",
+   "Avis/Pakke distributør Molde."
+  ]
+ },
+ "Ledere av industriproduksjon mv.": {
+  "n": 10,
+  "omrade": {
+   "Håndverk, bygg og industri": 10
+  },
+  "eks": [
+   "CTO for interimoppdrag - bli en del av vår kandidatportefølj",
+   "Ønsker du å holde hjulene i gang på en av Norges mest spenne",
+   "Viken Bobil søker verksted ansvarlig - bli en del av vårt te"
+  ]
+ },
+ "Miljøvernrådgivere": {
+  "n": 10,
+  "omrade": {
+   "Ingeniør og teknikk": 2,
+   "Helse og omsorg": 2,
+   "Konsulent og rådgivning": 1,
+   "Kontor, HR og administrasjon": 1,
+   "Natur og miljø": 4
+  },
+  "eks": [
+   "Trainee",
+   "Biologisk rådgiver",
+   "Miljørådgiver/konsulent"
+  ]
+ },
+ "Salg og service / Tolk og oversettere": {
+  "n": 9,
+  "omrade": {
+   "Salg og kundeservice": 6,
+   "Kontor, HR og administrasjon": 1,
+   "Økonomi og finans": 1,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Tegnspråktolk ved Brønnøysund ungdomsskole",
+   "Samisk språkkoordinator",
+   "Tegnspråklærer/tegnspråkassistent"
+  ]
+ },
+ "Finans- og økonomisjefer": {
+  "n": 9,
+  "omrade": {
+   "Økonomi og finans": 9
+  },
+  "eks": [
+   "Growth VP - Sitecom",
+   "Vil du ha ansvaret for konsernregnskapet til et internasjona",
+   "Er du glad i tall og liker å jobbe sammen med andre med samm"
+  ]
+ },
+ "Andre montører": {
+  "n": 9,
+  "omrade": {
+   "Håndverk, bygg og industri": 9
+  },
+  "eks": [
+   "Fagperson i glassfaget",
+   "Elektromontører",
+   "VARMEPUMPEMONTØR MED F-GASS-SERTIFISERING"
+  ]
+ },
+ "Eiendomsmeglere og - forvaltere": {
+  "n": 9,
+  "omrade": {
+   "Salg og kundeservice": 4,
+   "IT og utvikling": 1,
+   "Ingeniør og teknikk": 3,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "ABChus søker boligkonsulent i Bergen",
+   "Teknisk forvalter",
+   "Eiendoms-/campusutvikler"
+  ]
+ },
+ "Finansanalytikere": {
+  "n": 9,
+  "omrade": {
+   "Økonomi og finans": 5,
+   "Salg og kundeservice": 1,
+   "IT og utvikling": 1,
+   "Data og analyse": 1,
+   "Markedsføring og kommunikasjon": 1
+  },
+  "eks": [
+   "Business Trainees",
+   "Produksjonsplanlegger",
+   "Ishavskraft søker trader- fysisk kraftmarked"
+  ]
+ },
+ "Utdanning / Ledere av omsorgstjenetser for barn": {
+  "n": 9,
+  "omrade": {
+   "Undervisning og barnehage": 7,
+   "Konsulent og rådgivning": 1,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Styrer/daglig leder i 70 % stilling til en hyggelig og liten",
+   "Avdelingsleder barne-, unge- og familietjenesten",
+   "Styrer vikariat Heggebø Frisluftsbarnehage SA"
+  ]
+ },
+ "Ledere av omsorgstjenester for barn": {
+  "n": 9,
+  "omrade": {
+   "Undervisning og barnehage": 7,
+   "Konsulent og rådgivning": 1,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Styrer/daglig leder i 70 % stilling til en hyggelig og liten",
+   "Avdelingsleder barne-, unge- og familietjenesten",
+   "Styrer vikariat Heggebø Frisluftsbarnehage SA"
+  ]
+ },
+ "Personalsjefer": {
+  "n": 9,
+  "omrade": {
+   "Konsulent og rådgivning": 6,
+   "Økonomi og finans": 1,
+   "Ingeniør og teknikk": 1,
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "People Operations Administrator at reMarkable",
+   "Vi søker ansvarlig for HR, regnskap og administrasjon.",
+   "Vil du lede og videreutvikle et sterkt landskapsmiljø i hjer"
+  ]
+ },
+ "Resepsjonister (ekskl. hotell);": {
+  "n": 9,
+  "omrade": {
+   "Kontor, HR og administrasjon": 9
+  },
+  "eks": [
+   "Søker strukturert og initiativrik Møtebooker",
+   "Kundemottaker med verkstedforståelse – sørg for effektiv dri",
+   "Sales Development Representative/Møtebooker - Norge"
+  ]
+ },
+ "IT / Ledere av IKT-enheter": {
+  "n": 9,
+  "omrade": {
+   "Markedsføring og kommunikasjon": 1,
+   "Salg og kundeservice": 1,
+   "Digitalisering og produkt": 4,
+   "Annet": 1,
+   "Ingeniør og teknikk": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Vil du være med å sikre våre militære kommunikasjonssystemer",
+   "Service Manager – SaaS & Customer Operations",
+   "Pådriver for digitalisering og omstilling"
+  ]
+ },
+ "Landmålere, kartografer mv.": {
+  "n": 9,
+  "omrade": {
+   "Ingeniør og teknikk": 8,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Spennende 2-årig prosjektstilling",
+   "GIS-Utvikler",
+   "Geodatamedarbeider"
+  ]
+ },
+ "Serviceelektronikere": {
+  "n": 8,
+  "omrade": {
+   "Håndverk, bygg og industri": 7,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Reparasjon av mobiltelefon - SERVICEELEKTRONIKER",
+   "Bilpåbygg - elektronikk - svakstrøm - bilelektro",
+   "Tekniker svakstrøm"
+  ]
+ },
+ "Sivilingeniører (industri og produksjon)": {
+  "n": 8,
+  "omrade": {
+   "Ingeniør og teknikk": 8
+  },
+  "eks": [
+   "Prosessingeniør innen bioteknologisk produksjon",
+   "Process Engineer (Team leader)",
+   "Vil du utvikle morgendagens produksjonsprosesser?"
+  ]
+ },
+ "Natur og miljø / Fiske, fangst og oppdrett": {
+  "n": 8,
+  "omrade": {
+   "Natur og miljø": 8
+  },
+  "eks": [
+   "Laks og eventyr!",
+   "Fisker",
+   "Røkter i Vest-Finnmark – vil du være med å produsere verdens"
+  ]
+ },
+ "Andre bygningsarbeidere": {
+  "n": 8,
+  "omrade": {
+   "Håndverk, bygg og industri": 8
+  },
+  "eks": [
+   "Seeking Scaffolders for project in Bodø, Norway",
+   "Vi leter etter erfarne stillasmontører!",
+   "Scaffolders / Stillasarbetare / OSLO ASAP / 50 H WEEKS / TEA"
+  ]
+ },
+ "Skipsmaskinister": {
+  "n": 8,
+  "omrade": {
+   "Logistikk og transport": 8
+  },
+  "eks": [
+   "Torghatten søker 1. maskinist",
+   "1. maskinist på LNG-fartøy",
+   "1. maskinist sjøvakt 3:3"
+  ]
+ },
+ "Andre musikklærere": {
+  "n": 8,
+  "omrade": {
+   "Undervisning og barnehage": 7,
+   "Design, kultur og media": 1
+  },
+  "eks": [
+   "Musikk- og kulturskolelærer",
+   "Faglig sterk lærer med hjerte for elevene søkes til Rasta sk",
+   "Kulturskolelærer"
+  ]
+ },
+ "Skogteknikere": {
+  "n": 8,
+  "omrade": {
+   "Natur og miljø": 7,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Fjelloppsyn – Engerdal fjellstyre",
+   "Rådgjevar i Fjellnettverket",
+   "Skogselskapet i Trøndelag søker skog- og informasjonskonsule"
+  ]
+ },
+ "Kundebehandlere lån og kreditt": {
+  "n": 8,
+  "omrade": {
+   "Økonomi og finans": 8
+  },
+  "eks": [
+   "Vil du være med på fremtidens bankreise?",
+   "Rådgiver Privatmarked",
+   "Bygg spisskompetanse innen internasjonal betaling"
+  ]
+ },
+ "Organisasjonsrådgivere": {
+  "n": 8,
+  "omrade": {
+   "Kontor, HR og administrasjon": 7,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Kickstart karrieren din innen B2B-salg – bli vår neste rådgi",
+   "Organisasjonskonsulent som skaper rom for tro, håp og undrin",
+   "Organisasjonsrådgiver Østlandskontakten"
+  ]
+ },
+ "Reklamedistributører mv.": {
+  "n": 8,
+  "omrade": {
+   "Markedsføring og kommunikasjon": 8
+  },
+  "eks": [
+   "Avis/Pakke distributør Molde.",
+   "Julevikar som bud på natt i Oslo, Asker, Bærum og Follo",
+   "Lever aviser, pakker og frokost"
+  ]
+ },
+ "Offiserer fra fenrik og høyere grad": {
+  "n": 8,
+  "omrade": {
+   "Sikkerhet og beredskap": 7,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Er du interessert i å jobbe som stabsoffiser innen K2IS i Fo",
+   "Vil du jobbe som vakthavende offiser hos oss?",
+   "Vil du jobbe som stabsoffiser hos oss?"
+  ]
+ },
+ "Kjøreskolelærere": {
+  "n": 7,
+  "omrade": {
+   "Undervisning og barnehage": 7
+  },
+  "eks": [
+   "Engasjerte trafikklærere søkes",
+   "Trafikklærer for tunge kjøretøy",
+   "Vi søker trafikklærer i Holmestrand!🚘🚘"
+  ]
+ },
+ "Melke- og husdyrprodusenter": {
+  "n": 7,
+  "omrade": {
+   "Natur og miljø": 7
+  },
+  "eks": [
+   "Landbruksvikar i Ål og Hol",
+   "100% stilling som avløser i Søndre Meløy",
+   "Avløser, melkeproduksjon"
+  ]
+ },
+ "Eiendomsmeglere- og forvaltere": {
+  "n": 7,
+  "omrade": {
+   "Salg og kundeservice": 6,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Vi søker Eiendomsmegler / Eiendomsmegler fullmektig",
+   "Eiendomsforvalter",
+   "Vi søker en ny kollega til utleieavdelingen! (50–100 %)"
+  ]
+ },
+ "Meteorologer": {
+  "n": 7,
+  "omrade": {
+   "Ingeniør og teknikk": 7
+  },
+  "eks": [
+   "Personell til de meteorologiske stasjoner på Jan Mayen, Bjør",
+   "Sommerstudenter innen klima- og energiomstilling",
+   "Rådgiver innen klima og miljø"
+  ]
+ },
+ "Forsknings- og utviklingsledere": {
+  "n": 7,
+  "omrade": {
+   "Undervisning og barnehage": 5,
+   "Helse og omsorg": 1,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Product Development Trainee",
+   "Forskningsrådgiver",
+   "Forsker / Forskningsrådgiver"
+  ]
+ },
+ "Renseri- og vaskerimaskinoperatører": {
+  "n": 7,
+  "omrade": {
+   "Håndverk, bygg og industri": 7
+  },
+  "eks": [
+   "Assistent/ Fagarbeidar",
+   "Ferievikar Fellesvaskeriet",
+   "Vi søker vaskeriassistent i 100 % stilling"
+  ]
+ },
+ "Hjelpearbeidere i gartneri mv.": {
+  "n": 7,
+  "omrade": {
+   "Natur og miljø": 7
+  },
+  "eks": [
+   "Gravplassarbeider",
+   "Kirkegårdsarbeider 50% stilling Råde kirkegård",
+   "Gravplassarbeider i Elverum - 100 % stilling"
+  ]
+ },
+ "Ledere av IKT-enheter": {
+  "n": 7,
+  "omrade": {
+   "Markedsføring og kommunikasjon": 1,
+   "Salg og kundeservice": 1,
+   "Annet": 1,
+   "Digitalisering og produkt": 2,
+   "Ingeniør og teknikk": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Vil du være med å sikre våre militære kommunikasjonssystemer",
+   "Service Manager – SaaS & Customer Operations",
+   "Stipendiat i informasjonssystemer – KIs rolle i klimarisiko "
+  ]
+ },
+ "Andre helseyrker": {
+  "n": 7,
+  "omrade": {
+   "Helse og omsorg": 7
+  },
+  "eks": [
+   "Ledig vikariat som driftskoordinator",
+   "Arbeidsleder til prosjekt JOB:U",
+   "Tilkallingsvikar i tilrettelagt arbeid"
+  ]
+ },
+ "Applikasjonsprogrammerere": {
+  "n": 6,
+  "omrade": {
+   "IT og utvikling": 5,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "Growth Manager - Energy Simulation",
+   "Operational Process Specialist",
+   "Er Linux, automatisering og kritisk infrastruktur noe for de"
+  ]
+ },
+ "Nettverksansvarlige": {
+  "n": 6,
+  "omrade": {
+   "IT og utvikling": 6
+  },
+  "eks": [
+   "IT & Infrastructure Engineer",
+   "Er Linux, automatisering og kritisk infrastruktur noe for de",
+   "Cloud Infrastructure Engineer (Sandefjord, Oslo eller Bergen"
+  ]
+ },
+ "Bilvaskere": {
+  "n": 6,
+  "omrade": {
+   "Service, mat og reiseliv": 5,
+   "Salg og kundeservice": 1
+  },
+  "eks": [
+   "Camper Van Cleaner: Make Every Ride Sparkle",
+   "Klargjører (deltid)",
+   "Laage Auto søker deltidsmedarbeider"
+  ]
+ },
+ "Havbruksarbeidere": {
+  "n": 6,
+  "omrade": {
+   "Natur og miljø": 6
+  },
+  "eks": [
+   "Laks og eventyr!",
+   "Røkter i Vest-Finnmark – vil du være med å produsere verdens",
+   "Vil du være med å produsere verdens beste regnbueørret? Vi s"
+  ]
+ },
+ "Ledere av eldreomsorg": {
+  "n": 6,
+  "omrade": {
+   "Helse og omsorg": 6
+  },
+  "eks": [
+   "Helgestillinger til Hjemmetjenesten avd. Kjerrheia, Ytre- og",
+   "Vi søker",
+   "Studenter til helgestillinger - Hjemmetjenesten Askim"
+  ]
+ },
+ "Informasjonsskrankemedarbeidere": {
+  "n": 6,
+  "omrade": {
+   "Kontor, HR og administrasjon": 6
+  },
+  "eks": [
+   "Bli en del av vårt team som Game Master i en spennende Escap",
+   "Vi søker kundeservicetalenter i Bergen!",
+   "Vil du bli en del av laget som sørger for førsteklasses kund"
+  ]
+ },
+ "Ledere av bygge- og anleggsvirksomhet": {
+  "n": 6,
+  "omrade": {
+   "Håndverk, bygg og industri": 5,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Vil du lede etableringen av Götenehus i Norge?",
+   "Vil du ha ansvar og stor frihet der bygget reiser seg?",
+   "Eiendoms-/campusutvikler"
+  ]
+ },
+ "Operatører innen kjemisk industri": {
+  "n": 6,
+  "omrade": {
+   "Ingeniør og teknikk": 4,
+   "Håndverk, bygg og industri": 2
+  },
+  "eks": [
+   "Vi søker laborant",
+   "Formann på Mekanisk avdeling søkes",
+   "Fagarbeider med fagbrev innen tekniske fag"
+  ]
+ },
+ "Dommere": {
+  "n": 6,
+  "omrade": {
+   "Jus": 6
+  },
+  "eks": [
+   "To (tre) embeter som lagdommer ved Borgarting lagmannsrett",
+   "Embete som tingrettsdommer ved Nordmøre og Romsdal tingrett",
+   "Embete som tingrettsdommer ved Agder tingrett"
+  ]
+ },
+ "Agroteknikere": {
+  "n": 6,
+  "omrade": {
+   "Natur og miljø": 5,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Landbruksrettleiar 50% vikariar",
+   "ID 1078 Rådgjevar innan vilt, landbruk, natur, miljø - 100% ",
+   "Landbruksrådgiver med fagansvar"
+  ]
+ },
+ "Andre programvare- og applikasjonsutviklere": {
+  "n": 6,
+  "omrade": {
+   "IT og utvikling": 5,
+   "Digitalisering og produkt": 1
+  },
+  "eks": [
+   "Har du sans for testutvikling og gode prosesser?",
+   "Sikre kvalitet i komplekse systemer – Vi søker Quality Assur",
+   "Produkteier digitale kundeflater"
+  ]
+ },
+ "Strategi- og planleggingssjefer": {
+  "n": 6,
+  "omrade": {
+   "Konsulent og rådgivning": 4,
+   "IT og utvikling": 1,
+   "Jus": 1
+  },
+  "eks": [
+   "HSE Manager",
+   "Programme Officer - Thematic & Country Support",
+   "Rådgjevar (jurist) - helse og omsorg"
+  ]
+ },
+ "Sjefskokker": {
+  "n": 6,
+  "omrade": {
+   "Service, mat og reiseliv": 6
+  },
+  "eks": [
+   "Head Chef – New Restaurant Opening | Amigos, Hamar, Norway",
+   "Kokk med lidenskap for italiensk mat",
+   "Kjøkkenansvarlig på Gartnerløkka – gi barna gode matvaner fr"
+  ]
+ },
+ "Montører av mekaniske produkter": {
+  "n": 5,
+  "omrade": {
+   "Ingeniør og teknikk": 4,
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "We are looking for :  • Welders 111, 136/138, 141 • Industri",
+   "Bli montør i brannsikring i Mo i Rana",
+   "Klar for tyngre skruing? Industrimontør til Bergen Engines"
+  ]
+ },
+ "Trenere og idrettsdommere": {
+  "n": 5,
+  "omrade": {
+   "Design, kultur og media": 5
+  },
+  "eks": [
+   "Padel City Ryen søker padelcoach",
+   "Fotballtrener",
+   "Ridelærer på timebasis søkes til Nordmarka Rideskole"
+  ]
+ },
+ "Slaktere, fiskehandlere mv": {
+  "n": 5,
+  "omrade": {
+   "Håndverk, bygg og industri": 5
+  },
+  "eks": [
+   "Slakterimedarbeider på Furuset, Oslo",
+   "kjøttmedarbeidere ved IMS Drammen",
+   "Retail Butcher – Department Manager  EUROSPAR Moa – Ålesund,"
+  ]
+ },
+ "Metalldreiere mv.": {
+  "n": 5,
+  "omrade": {
+   "Ingeniør og teknikk": 5
+  },
+  "eks": [
+   "CNC operatør / Dreier",
+   "Hydema AS søker en erfaren og selvstendig medarbeider til vå",
+   "Servicetekniker / Serviceingeniør innen CNC-maskiner – Stava"
+  ]
+ },
+ "Nett- og multimediautviklere": {
+  "n": 5,
+  "omrade": {
+   "Markedsføring og kommunikasjon": 2,
+   "IT og utvikling": 3
+  },
+  "eks": [
+   "Kampanje-rådgiver / SEO-utvikler - Porsgrunn",
+   "Creator Manager [Podads]",
+   "Sushi og Thai søker kreativ innholdsskaper / UCG"
+  ]
+ },
+ "Kultur og kreative yrker / Kunst  og kunsthåndverk": {
+  "n": 5,
+  "omrade": {
+   "Design, kultur og media": 3,
+   "Ingeniør og teknikk": 1,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "Frisør",
+   "Høgskolelektor i keramikk 50 %",
+   "Høgskolelektor i keramikk 40 % åremål"
+  ]
+ },
+ "Bygg og anlegg / Ingeniør miljøteknikk": {
+  "n": 5,
+  "omrade": {
+   "Ingeniør og teknikk": 5
+  },
+  "eks": [
+   "Vi søker KHMS-koordinator til vikariat hos Lingalaks!",
+   "Sommerjobb 2027 – Energi og Miljø",
+   "Trainee"
+  ]
+ },
+ "Interiørdesignere og dekoratører": {
+  "n": 5,
+  "omrade": {
+   "Design, kultur og media": 5
+  },
+  "eks": [
+   "Interiørdesigner med salgsteft – Møbelringen Skien",
+   "Visual Merchandiser",
+   "Power Drammen søker Kjøkkendesigner"
+  ]
+ },
+ "Sivilingeniører (maskin- og marinteknikk)": {
+  "n": 5,
+  "omrade": {
+   "Ingeniør og teknikk": 4,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Vil du skreddersy bymøbler til byrom over hele verden?",
+   "Platform Engineer – Core Automation",
+   "Vil du lede spennende ventilasjonsprosjekter fra start til s"
+  ]
+ },
+ "Industri og produksjon / Trevarearbeid og –foredling": {
+  "n": 5,
+  "omrade": {
+   "Håndverk, bygg og industri": 5
+  },
+  "eks": [
+   "Produksjonsmedarbeider",
+   "Produksjonsmedarbeider takstol",
+   "Vi søker dyktige møbelmontører i Oslo / Skilled furniture as"
+  ]
+ },
+ "Oversettere, tolker mv.": {
+  "n": 5,
+  "omrade": {
+   "Salg og kundeservice": 3,
+   "Kontor, HR og administrasjon": 1,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Samisk språkkoordinator",
+   "Tegnspråklærer/tegnspråkassistent",
+   "Barkoe goh åarjelsaemien gïele- jïh kultuvrekonsulente/Sørsa"
+  ]
+ },
+ "Speditører og befraktere": {
+  "n": 5,
+  "omrade": {
+   "Logistikk og transport": 5
+  },
+  "eks": [
+   "Befrakter - NSK Transport - Bodø",
+   "Vi søker etter 1 befraktere",
+   "Transportmedarbeider med overordnet bilansvar"
+  ]
+ },
+ "Transport og lager / Lufttrafikk": {
+  "n": 5,
+  "omrade": {
+   "Logistikk og transport": 3,
+   "Kontor, HR og administrasjon": 1,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Assistant Flight Operation Manager og Flight Engineer",
+   "Bli luftambulansepilot! Søk i dag og bli en del av teamet so",
+   "Ønsker du en nøkkelrolle innen vedlikehold og luftdyktighet "
+  ]
+ },
+ "Platearbeidere": {
+  "n": 5,
+  "omrade": {
+   "Håndverk, bygg og industri": 4,
+   "Markedsføring og kommunikasjon": 1
+  },
+  "eks": [
+   "Vi søker platearbeidere og sveisere til langvarig prosjekt m",
+   "Platearbeider? Bli med på laget i Trosvik da vel!",
+   "Platearbeidere/sveisere på utkikk etter arbeid i Gudbrandsda"
+  ]
+ },
+ "Industri og produksjon / Andre hjelpearbeidere": {
+  "n": 5,
+  "omrade": {
+   "Håndverk, bygg og industri": 5
+  },
+  "eks": [
+   "Teknisk  vedlikehaldsmedarbeidar",
+   "Jaro søker hjelpearbeidere",
+   "Teknisk operatør Slakteri"
+  ]
+ },
+ "Spesialister i pedagogikk": {
+  "n": 5,
+  "omrade": {
+   "Undervisning og barnehage": 5
+  },
+  "eks": [
+   "Rådgiver",
+   "Studierådgiver",
+   "Undervisningsinspektør Komsa skole/ Gorravári skuvla"
+  ]
+ },
+ "Databasedesignere og -administratorer": {
+  "n": 5,
+  "omrade": {
+   "Markedsføring og kommunikasjon": 1,
+   "IT og utvikling": 4
+  },
+  "eks": [
+   "Data & Analytics Engineer til Amedia - Norges største utgive",
+   "Senior løsningsarkitekt/dataarkitekt (50-60%)",
+   "Informasjons- og dataarkitekt"
+  ]
+ },
+ "Brukerstøtte, IKT": {
+  "n": 5,
+  "omrade": {
+   "IT og utvikling": 5
+  },
+  "eks": [
+   "Bli med på å styrke vår førstelinjesupport!",
+   "Support Manager",
+   "Supportkonsulent"
+  ]
+ },
+ "Religiøse yrker": {
+  "n": 5,
+  "omrade": {
+   "Design, kultur og media": 5
+  },
+  "eks": [
+   "Praktikanter i Sjømannskirken 2027-2028",
+   "Diakon i Østre Bærum",
+   "Diakon"
+  ]
+ },
+ "Brukerstøttere, IKT": {
+  "n": 5,
+  "omrade": {
+   "IT og utvikling": 5
+  },
+  "eks": [
+   "Help us deliver reliable, secure and high-quality IT service",
+   "IT Support & Operations Specialist",
+   "Technical & Warranty Support Specialist"
+  ]
+ },
+ "Altmuligmann": {
+  "n": 5,
+  "omrade": {
+   "Håndverk, bygg og industri": 5
+  },
+  "eks": [
+   "Arbeider",
+   "Ringevikar i realfag",
+   "Vi søker ekstrahjelp til Glitter Farmandstredet"
+  ]
+ },
+ "Arbeidsleder, industri": {
+  "n": 5,
+  "omrade": {
+   "Håndverk, bygg og industri": 5
+  },
+  "eks": [
+   "Fagarbeider kaivedlikehold",
+   "Formann",
+   "Vil du lede skiftene på vårt nye logistikksenter?"
+  ]
+ },
+ "Oversettere, tolker mv": {
+  "n": 4,
+  "omrade": {
+   "Salg og kundeservice": 3,
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Tegnspråktolk ved Brønnøysund ungdomsskole",
+   "Tegnspråktolk i Giske – tolkelønn også i SFO",
+   "Davvisámegiel dulka ja giellabargi – 75% bistevaš virgi"
+  ]
+ },
+ "Isolatører mv.": {
+  "n": 4,
+  "omrade": {
+   "Håndverk, bygg og industri": 4
+  },
+  "eks": [
+   "Branntekniker",
+   "Isolatør søkes/Insulation fitter wanted!",
+   "Bli montør i brannsikring i Mo i Rana"
+  ]
+ },
+ "Hjelpearbeidere i bygg": {
+  "n": 4,
+  "omrade": {
+   "Håndverk, bygg og industri": 4
+  },
+  "eks": [
+   "Hjelpearbeider - Fuging - Sesong",
+   "Sommerjobb 2027 – Bygg – Region Øst",
+   "Jobb med produksjon i et ledende industriselskap!"
+  ]
+ },
+ "Sivilingeniører (bygg og anlegg)": {
+  "n": 4,
+  "omrade": {
+   "Ingeniør og teknikk": 3,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Sommerjobb 2027 – Bygg – Consto Bergen",
+   "Vil du kombinere operativt arbeid med en leadrolle innen str",
+   "Researcher in Mooring Design and Analysis for Offshore Float"
+  ]
+ },
+ "Takstmenn": {
+  "n": 4,
+  "omrade": {
+   "Økonomi og finans": 3,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Er du en selvdreven vinner som brenner for å skape resultate",
+   "Takstingeniør – deltid",
+   "Rådgivar eigedom"
+  ]
+ },
+ "Sykkelreparatører mv.": {
+  "n": 4,
+  "omrade": {
+   "Håndverk, bygg og industri": 4
+  },
+  "eks": [
+   "Sykkelmekaniker hos Zen Sykkel i Oslo",
+   "Maskinarbeider / CNC-operatør",
+   "Mekaniker/Sykkelmekaniker"
+  ]
+ },
+ "Operatører innen treforedling": {
+  "n": 4,
+  "omrade": {
+   "Håndverk, bygg og industri": 4
+  },
+  "eks": [
+   "Produksjonsmedarbeider",
+   "Produksjonsmedarbeider takstol",
+   "Allsidig og praktisk medarbeider"
+  ]
+ },
+ "Dyrepleier": {
+  "n": 4,
+  "omrade": {
+   "Helse og omsorg": 4
+  },
+  "eks": [
+   "Dyrepleier søkes til 100% vikariat!",
+   "Søker dyrepleier til VetXL Tønsberg",
+   "Dyrepleier ved Enhet for dyrepleie – kirurgi, indremedisin, "
+  ]
+ },
+ "Gjenvinningsarbeidere": {
+  "n": 4,
+  "omrade": {
+   "Håndverk, bygg og industri": 1,
+   "Service, mat og reiseliv": 3
+  },
+  "eks": [
+   "Vi ser etter en Operatør til vår filial i Hommelvik",
+   "Mottakskontrollør til solid renovasjonsbedrift",
+   "Operatør Balsfjord"
+  ]
+ },
+ "Ingeniører innen petroleum, bergverk og metallurgi": {
+  "n": 4,
+  "omrade": {
+   "Ingeniør og teknikk": 4
+  },
+  "eks": [
+   "Product Lifecycle Management Engineer- Sandvika",
+   "Vil du kombinere operativt arbeid med en leadrolle innen pip",
+   "Subsea Completion Engineer"
+  ]
+ },
+ "Rådgivere innen kompetanseutvikling": {
+  "n": 4,
+  "omrade": {
+   "Kontor, HR og administrasjon": 2,
+   "IT og utvikling": 1,
+   "Jus": 1
+  },
+  "eks": [
+   "Rådgjevar for opplæring i bedrift",
+   "Smidig Coach",
+   "Er du vår nye organisasjons- og lederutvikler?"
+  ]
+ },
+ "Kran- og heisførere": {
+  "n": 4,
+  "omrade": {
+   "Håndverk, bygg og industri": 4
+  },
+  "eks": [
+   "Sjåfør til  kranbil søkes",
+   "Kranbilsjåfør",
+   "Heisvert ved Fulufjellet i Ljørdalen – vintersesongen 2026/2"
+  ]
+ },
+ "Grafiske- og multimediadesignere": {
+  "n": 4,
+  "omrade": {
+   "Design, kultur og media": 3,
+   "Digitalisering og produkt": 1
+  },
+  "eks": [
+   "Designer",
+   "NTBs bildebyrå søker visuell rådgiver",
+   "Grafisk- og digital designer vikariat"
+  ]
+ },
+ "Andre hjelpearbeidere i industri": {
+  "n": 4,
+  "omrade": {
+   "Håndverk, bygg og industri": 4
+  },
+  "eks": [
+   "Teknisk  vedlikehaldsmedarbeidar",
+   "Jaro søker hjelpearbeidere",
+   "Teknisk operatør Slakteri"
+  ]
+ },
+ "Sivilagronomer mv.": {
+  "n": 4,
+  "omrade": {
+   "Natur og miljø": 3,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Vi søker rådgiver/kundekontakt – med gen for salg og hjerte ",
+   "PhD candidate in applied ecology, focusing on soil ecology a",
+   "Vil du bidra til å sikre trygt fôr til norske dyr?"
+  ]
+ },
+ "Kultur og kreative yrker / Underholdning, scene og teater": {
+  "n": 4,
+  "omrade": {
+   "Håndverk, bygg og industri": 1,
+   "Design, kultur og media": 3
+  },
+  "eks": [
+   "VG søker regissør, fotografer og klipper til TV-dokumentar",
+   "Teater i Glåmdal søker kreativ og engasjert produsent",
+   "Er du en erfaren regissør og manusansvarlig?"
+  ]
+ },
+ "Teknikere innen telekommunikasjon": {
+  "n": 4,
+  "omrade": {
+   "Håndverk, bygg og industri": 4
+  },
+  "eks": [
+   "Er du interessert i å jobbe som stabsbefal innen K2IS i Fors",
+   "Har du kompetanse innen samband og sikkerhet? Vi trenger deg",
+   "Ass G-6 Systemtekniker samband"
+  ]
+ },
+ "Nettverks- og systemteknikere, IKT": {
+  "n": 4,
+  "omrade": {
+   "IT og utvikling": 4
+  },
+  "eks": [
+   "Har du Cisco-kompetanse og er klar for spennende nettverksop",
+   "Nettverkskonsulent",
+   "Vi søker deg med interesse for moderne nettverk og infrastru"
+  ]
+ },
+ "Slaktere, fiskehandlere mv.": {
+  "n": 3,
+  "omrade": {
+   "Håndverk, bygg og industri": 3
+  },
+  "eks": [
+   "Fillet trimmer for salmon factory, with either English, Russ",
+   "Experienced in salmon filleting or food production? We want ",
+   "Klar for en aktiv start på nyåret? Bli med på laget hos Nort"
+  ]
+ },
+ "Dyrepassere og -trenere mv.": {
+  "n": 3,
+  "omrade": {
+   "Helse og omsorg": 3
+  },
+  "eks": [
+   "Experienced DOG GROOMER in OSLO – 1 Month Free Accommodation",
+   "Hundefrisør med erfaring",
+   "Fengselsoverbetjent - Hundefører"
+  ]
+ },
+ "Andre språklærere": {
+  "n": 3,
+  "omrade": {
+   "Undervisning og barnehage": 3
+  },
+  "eks": [
+   "Vikarpool tospråklig lærer",
+   "Norsklærer til språkskole i vekst – fleksibel deltidsstillin",
+   "20 % vikariat i tysk"
+  ]
+ },
+ "Fotografer og filmfotografer": {
+  "n": 3,
+  "omrade": {
+   "Design, kultur og media": 1,
+   "Håndverk, bygg og industri": 1,
+   "Markedsføring og kommunikasjon": 1
+  },
+  "eks": [
+   "Fotograf (Frilanser)",
+   "VG søker regissør, fotografer og klipper til TV-dokumentar",
+   "VIDEOGRAF / KLIPPER – KREATIV INNHOLDSPRODUKSJON I ET BYRÅ I"
+  ]
+ },
+ "Helse og sosial / Ernæringsfysiolog": {
+  "n": 3,
+  "omrade": {
+   "IT og utvikling": 1,
+   "Helse og omsorg": 2
+  },
+  "eks": [
+   "Produktutvikler innen matproduksjon",
+   "Klinisk ernæringsfysiolog",
+   "Klinisk ernæringsfysiolog"
+  ]
+ },
+ "Ernæringsfysiologer": {
+  "n": 3,
+  "omrade": {
+   "IT og utvikling": 1,
+   "Helse og omsorg": 2
+  },
+  "eks": [
+   "Produktutvikler innen matproduksjon",
+   "Klinisk ernæringsfysiolog",
+   "Klinisk ernæringsfysiolog"
+  ]
+ },
+ "Grafiske og multimediadesignere": {
+  "n": 3,
+  "omrade": {
+   "Digitalisering og produkt": 2,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "UX Designer in Growth team",
+   "Fra brukerinnsikt til beslutninger som gjør en forskjell",
+   "Lyst på erfaring fra ett av Norges største IT-miljøer?"
+  ]
+ },
+ "Andre lærere i estetiske fag": {
+  "n": 3,
+  "omrade": {
+   "Undervisning og barnehage": 3
+  },
+  "eks": [
+   "Danselærer",
+   "Kulturskolen søker tilkallingsvikarer",
+   "Dansepedagog"
+  ]
+ },
+ "Sivilingeniører (industri og produksjon);": {
+  "n": 3,
+  "omrade": {
+   "Ingeniør og teknikk": 2,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Vil du skreddersy bymøbler til byrom over hele verden?",
+   "Product Engineer - R&D - Construction",
+   "Operational Process Specialist"
+  ]
+ },
+ "Sivilingeniører (elkraftteknikk);": {
+  "n": 3,
+  "omrade": {
+   "Ingeniør og teknikk": 3
+  },
+  "eks": [
+   "Vil du jobbe med de mest spennende høyspenningsanleggene i N",
+   "Bli med og utvikle fremtidens forsvarsteknologi!",
+   "Kraftsystemingeniør - Driftssentral Tromsø"
+  ]
+ },
+ "Kjemikere": {
+  "n": 3,
+  "omrade": {
+   "Ingeniør og teknikk": 2,
+   "Data og analyse": 1
+  },
+  "eks": [
+   "Forsker i elektrokjemisk batteridegradering",
+   "Er du masterstudent innen kjemi eller bioteknologi?",
+   "Forsker i analytisk kjemi"
+  ]
+ },
+ "Montører av elektriske og elektroniske produkter": {
+  "n": 3,
+  "omrade": {
+   "Ingeniør og teknikk": 3
+  },
+  "eks": [
+   "Elektronikk- og produksjonstekniker – Bli med på vår oppstar",
+   "Er du praktisk anlagt, nøyaktig og trives med å bruke henden",
+   "Har du sans for detaljer og erfaring med lodding?"
+  ]
+ },
+ "Håndverkere / Feier": {
+  "n": 3,
+  "omrade": {
+   "Håndverk, bygg og industri": 3
+  },
+  "eks": [
+   "Helten i asbestdrakten!",
+   "Vikariat som Brannforebygger",
+   "NORBR - Forebyggende avdeling"
+  ]
+ },
+ "Feiere, fasaderenholdere mv.": {
+  "n": 3,
+  "omrade": {
+   "Håndverk, bygg og industri": 3
+  },
+  "eks": [
+   "Helten i asbestdrakten!",
+   "Vikariat som Brannforebygger",
+   "NORBR - Forebyggende avdeling"
+  ]
+ },
+ "Konferanse- og arrangementsplanleggere": {
+  "n": 3,
+  "omrade": {
+   "Service, mat og reiseliv": 3
+  },
+  "eks": [
+   "Meeting & Events Host / Coordinator",
+   "Lærer i norsk som andrespråk: to faste stillinger i Oslo (65",
+   "Vil du bli vår nye Kulturhusmedarbeider?"
+  ]
+ },
+ "Glassarbeidere": {
+  "n": 3,
+  "omrade": {
+   "Håndverk, bygg og industri": 3
+  },
+  "eks": [
+   "Glassarbeider/tømrer søkes til fast stilling",
+   "Montør Solskjerming",
+   "Vil du bli tilkallingsvakt som bilglassassistent?"
+  ]
+ },
+ "Tekniske tegnere": {
+  "n": 3,
+  "omrade": {
+   "Ingeniør og teknikk": 3
+  },
+  "eks": [
+   "Har du erfaring med mekanisk design og teknisk underlag?",
+   "Vil du vere med å utvikle framtidas løysingar for landbasert",
+   "BIM-operatør"
+  ]
+ },
+ "Kultur og kreative yrker / Fritid": {
+  "n": 3,
+  "omrade": {
+   "Design, kultur og media": 3
+  },
+  "eks": [
+   "Vil du lede og utvikle en unik kulturarena i Longyearbyen?",
+   "Sentermedarbeider og instruktør",
+   "Bli vår nye teatersjef og samfunnsbygger"
+  ]
+ },
+ "Sports-, rekreasjons- og kultursenterledere": {
+  "n": 3,
+  "omrade": {
+   "Design, kultur og media": 3
+  },
+  "eks": [
+   "Vil du lede og utvikle en unik kulturarena i Longyearbyen?",
+   "Sentermedarbeider og instruktør",
+   "Bli vår nye teatersjef og samfunnsbygger"
+  ]
+ },
+ "Sivilingeniører (elkraftteknikk)": {
+  "n": 3,
+  "omrade": {
+   "Ingeniør og teknikk": 3
+  },
+  "eks": [
+   "Elektroingeniør – Olje og gass | Bergen / Kollsnes",
+   "Ingeniør i elkraftteknikk",
+   "Nettplanlegger"
+  ]
+ },
+ "Kran- og heisførere mv.": {
+  "n": 3,
+  "omrade": {
+   "Håndverk, bygg og industri": 3
+  },
+  "eks": [
+   "Kabeloperatør hos Norsjø Kabelpark for 2027 sesongen?",
+   "Kjører du truck og kran? Da er det deg vi vil snakke med!",
+   "Slusevoktere - sommerjobb i Telemarkskanalen"
+  ]
+ },
+ "Konferanse- og arrangementsplanleggere mv.": {
+  "n": 3,
+  "omrade": {
+   "Kontor, HR og administrasjon": 1,
+   "IT og utvikling": 1,
+   "Service, mat og reiseliv": 1
+  },
+  "eks": [
+   "Kursansvarlig jobbsøkerkurs",
+   "Konferanse- og IT-ansvarlig",
+   "Sales Manager, Meetings & Events (vikariat)"
+  ]
+ },
+ "Toppledere i offentlig administrasjon": {
+  "n": 3,
+  "omrade": {
+   "Konsulent og rådgivning": 3
+  },
+  "eks": [
+   "Assisterende generalsekretær Epilepsiforbundet",
+   "Vil du lede Vestre Toten gjennom en av kommunens viktigste u",
+   "Teknisk sektor"
+  ]
+ },
+ "Kontrolloperatører ved olje- og naturgassraffineringsanlegg": {
+  "n": 3,
+  "omrade": {
+   "Ingeniør og teknikk": 3
+  },
+  "eks": [
+   "Completion Engineer",
+   "Subsea Completion Engineer",
+   "Midlertidige operatører i produksjon"
+  ]
+ },
+ "Finansmeglere": {
+  "n": 3,
+  "omrade": {
+   "Salg og kundeservice": 2,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Er du sulten på høy provisjon?",
+   "Ishavskraft søker trader- fysisk kraftmarked",
+   "Vil du bli med å videreutvikle Software i et av Norges leden"
+  ]
+ },
+ "Verktøymaker, låsesmeder mv.": {
+  "n": 3,
+  "omrade": {
+   "Håndverk, bygg og industri": 3
+  },
+  "eks": [
+   "Lærer i teknologi- og industrifag TIF",
+   "Klar for en jobb i industrien på Askøy – med teknologi i fok",
+   "Servicetekniker Lås og beslag"
+  ]
+ },
+ "Geologer og geofysikere": {
+  "n": 3,
+  "omrade": {
+   "Ingeniør og teknikk": 3
+  },
+  "eks": [
+   "Fast medlem og varamedlemmer i steriliseringsnemnda",
+   "Vær med å sikre et pålitelig grunnlag for posisjonering i en",
+   "Vil du være med på tidenes satsing på fylkesveier som NVDB-f"
+  ]
+ },
+ "Ledere innen skogbruk, gartnerier mv.": {
+  "n": 3,
+  "omrade": {
+   "Natur og miljø": 2,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Fagansvarleg for Lom og Skjåk landbrukskontor",
+   "Parkforvalter",
+   "Parkforvalter (ett års vikariat)"
+  ]
+ },
+ "Produkt- og klesdesignere": {
+  "n": 3,
+  "omrade": {
+   "Ingeniør og teknikk": 1,
+   "Design, kultur og media": 2
+  },
+  "eks": [
+   "Vi søker Maskiningeniør / Konstruktør / industridesigner – n",
+   "Sport Outlet søker etter Tekstildesigner til Tiny Trolls",
+   "Outlet Group søker Industridesigner – hardvare til sport og "
+  ]
+ },
+ "Andre prosesskontrolloperatører": {
+  "n": 3,
+  "omrade": {
+   "Data og analyse": 1,
+   "Ingeniør og teknikk": 2
+  },
+  "eks": [
+   "Er du en digital detektiv? Bli OSINT-operatør i Etterretning",
+   "Vil du jobbe med samfunnsviktig produksjonsarbeid?",
+   "Sveiser/Operatør sveiserobot"
+  ]
+ },
+ "Bud mv.": {
+  "n": 3,
+  "omrade": {
+   "Logistikk og transport": 2,
+   "Markedsføring og kommunikasjon": 1
+  },
+  "eks": [
+   "Vi søker avis- og pakkebud på Røros",
+   "Avis/Pakke distributør Molde.",
+   "Bærum - Lever aviser, pakker og frokost"
+  ]
+ },
+ "Sivilingeniører (maskin- og marin-teknikk);": {
+  "n": 3,
+  "omrade": {
+   "Ingeniør og teknikk": 3
+  },
+  "eks": [
+   "Forskningstekniker, overvintringsteamet i Antarktis 2027-202",
+   "Product Advisor - Advanced Manoeuvring",
+   "Vil du jobbe med kampsystemer på neste generasjon ubåt 212CD"
+  ]
+ },
+ "Teknikere innen luftfartssikkerhet": {
+  "n": 3,
+  "omrade": {
+   "Logistikk og transport": 1,
+   "Kontor, HR og administrasjon": 1,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Ønsker du en nøkkelrolle innen vedlikehold og luftdyktighet ",
+   "Vil du jobbe som kvalitetsauditør innen flyteknisk vedlikeho",
+   "Ønsker du å jobbe med redningsutstyr på Luftforsvarets redni"
+  ]
+ },
+ "Operatører innen produksjon av betong mv.": {
+  "n": 3,
+  "omrade": {
+   "Håndverk, bygg og industri": 2,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Klar for en jobb i industrien på Askøy – med teknologi i fok",
+   "Rå på betong? Bli med og bygg noe som varer!",
+   "Vi søker operatører til Betongindustri"
+  ]
+ },
+ "Helse- og miljøkontrollører": {
+  "n": 3,
+  "omrade": {
+   "Helse og omsorg": 1,
+   "Konsulent og rådgivning": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Har du kunnskap og erfaring med internkontroll på strategisk",
+   "HSE Manager",
+   "Inspektør i Trondheim - traineeprogrammet i staten"
+  ]
+ },
+ "Fysikere og astronomer": {
+  "n": 3,
+  "omrade": {
+   "Ingeniør og teknikk": 2,
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "Medisinsk fysiker / fysiker",
+   "Medisinsk fysikar, Stråleterapi",
+   "Stipendiat i Medisinsk Fysikk"
+  ]
+ },
+ "Dyrepassere og - trenere mv.": {
+  "n": 3,
+  "omrade": {
+   "Helse og omsorg": 2,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Fagarbeider gårdsdrift",
+   "Stord Dyreklinikk søker både dyrepleier og klinikkassistent",
+   "Glad i mennesker, dyr og god service? Vi søker resepsjonist/"
+  ]
+ },
+ "Energikontrolloperatører": {
+  "n": 3,
+  "omrade": {
+   "Ingeniør og teknikk": 2,
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Energimontører / Energiteknikere",
+   "Energimontør/Energitekniker",
+   "Energioperatør i Kraftverksgruppe Numedal og Valdres"
+  ]
+ },
+ "Andre daglige ledere i tjenesteytende virksomheter": {
+  "n": 3,
+  "omrade": {
+   "Service, mat og reiseliv": 3
+  },
+  "eks": [
+   "Vil du være med og utvikle framtidens måltids- og vaskeritje",
+   "Har du passion for bil og ledelse?",
+   "Vil du lede utviklingen av fremtidens kundeopplevelse i Boli"
+  ]
+ },
+ "Steinhoggere": {
+  "n": 3,
+  "omrade": {
+   "Håndverk, bygg og industri": 3
+  },
+  "eks": [
+   "Build Something That Lasts - Join Our Paving Team",
+   "Ønsker du å jobbe som steinlegger/anleggsgartner",
+   "Anleggsgartnere/Stenleggere – Sommersesongen 2027"
+  ]
+ },
+ "Kjemiingeniører": {
+  "n": 3,
+  "omrade": {
+   "Ingeniør og teknikk": 3
+  },
+  "eks": [
+   "Produksjonsteknikere",
+   "Vil du bidra til trygt drikkevann?",
+   "Laboratorieingeniør"
+  ]
+ },
+ "Arkivassistenter": {
+  "n": 3,
+  "omrade": {
+   "Kontor, HR og administrasjon": 3
+  },
+  "eks": [
+   "Arkivmedarbeider (engasjement)",
+   "Vil du være med å gjøre et av Norges største bedriftsarkiv t",
+   "100 % vikariat innen administrasjon og arkiv"
+  ]
+ },
+ "Matematikere, statistikere mv.": {
+  "n": 3,
+  "omrade": {
+   "Data og analyse": 1,
+   "Økonomi og finans": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Data Scientist - kunstig intelligens og maskinlæring",
+   "Statistician/Bioinformatician",
+   "Vil du gjøre komplekse valg enklere i en av Norges største I"
+  ]
+ },
+ "Vevere, strikkere mv. (innen husflidsproduksjon)": {
+  "n": 2,
+  "omrade": {
+   "Design, kultur og media": 1,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Frisør",
+   "Teknisk driftsoperatør bygg"
+  ]
+ },
+ "Sivilingeniører (miljøteknikk);": {
+  "n": 2,
+  "omrade": {
+   "Ingeniør og teknikk": 2
+  },
+  "eks": [
+   "Vi søker KHMS-koordinator til vikariat hos Lingalaks!",
+   "Trainee"
+  ]
+ },
+ "Operatører innen produksjon av betong mv": {
+  "n": 2,
+  "omrade": {
+   "Håndverk, bygg og industri": 2
+  },
+  "eks": [
+   "Klar for jobb ?",
+   "Betongarbeider/produksjonsarbeider - Askøy"
+  ]
+ },
+ "Sivilingeniører (miljøteknikk)": {
+  "n": 2,
+  "omrade": {
+   "Ingeniør og teknikk": 2
+  },
+  "eks": [
+   "Sommerjobb 2027 – Energi og Miljø",
+   "Vil du lede samarbeidet om et av Norges viktigste vassdrag?"
+  ]
+ },
+ "Protese- og tannteknikere": {
+  "n": 2,
+  "omrade": {
+   "Helse og omsorg": 2
+  },
+  "eks": [
+   "Tannteknikere – mobil og fast protetikk - Oslo",
+   "Tanntekniker – bidra til kvalitet og faglig utvikling – Mosj"
+  ]
+ },
+ "Keramikere mv.": {
+  "n": 2,
+  "omrade": {
+   "Design, kultur og media": 2
+  },
+  "eks": [
+   "Høgskolelektor i keramikk 50 %",
+   "Høgskolelektor i keramikk 40 % åremål"
+  ]
+ },
+ "Hjelpearbeidere (gårdsbruk/landbruk)": {
+  "n": 2,
+  "omrade": {
+   "Natur og miljø": 2
+  },
+  "eks": [
+   "Gårdsarbeider søkes – variert heltidsstilling innen husdyrpr",
+   "Gårdsarbeider/Avløser/Farmworker/milker"
+  ]
+ },
+ "Dekks- og maskinmannskap (skip);": {
+  "n": 2,
+  "omrade": {
+   "Logistikk og transport": 2
+  },
+  "eks": [
+   "Matros i 2/2 turnus i Flekkefjord",
+   "Maskinpasser i 2/2 turnus i Flekkefjord"
+  ]
+ },
+ "Renholdsledere i virksomheter": {
+  "n": 2,
+  "omrade": {
+   "Service, mat og reiseliv": 2
+  },
+  "eks": [
+   "Er du glad i mennesker, liker å ha oversikt og trives når de",
+   "Renholdsansvarlig på treningssenter (2 timer 3 kvelder i uke"
+  ]
+ },
+ "Hjelpearbeidere i anlegg": {
+  "n": 2,
+  "omrade": {
+   "Håndverk, bygg og industri": 2
+  },
+  "eks": [
+   "Arbeider/fagarbeider",
+   "Maskinfører/ produksjonsmedarbeider"
+  ]
+ },
+ "Dyrepleiere": {
+  "n": 2,
+  "omrade": {
+   "Helse og omsorg": 2
+  },
+  "eks": [
+   "Dyrepleier 100% stilling",
+   "Stord Dyreklinikk søker både dyrepleier og klinikkassistent"
+  ]
+ },
+ "Andre håndverkere": {
+  "n": 2,
+  "omrade": {
+   "Håndverk, bygg og industri": 2
+  },
+  "eks": [
+   "Blomsterdekoratør – fagbrev eller erfaring – Stokmarknes",
+   "Floriss søker blomsterdekoratør deltid"
+  ]
+ },
+ "Industrisyere": {
+  "n": 2,
+  "omrade": {
+   "Håndverk, bygg og industri": 2
+  },
+  "eks": [
+   "Har du erfaring med industriell søm? Vi vil høre fra deg!",
+   "Vi søker syerske til Victoria sin systue i Norheimsund!"
+  ]
+ },
+ "Mekanikere innen flytekniske fag": {
+  "n": 2,
+  "omrade": {
+   "Håndverk, bygg og industri": 2
+  },
+  "eks": [
+   "Vil du være med å bygge opp ett av få vedlikeholdssentre (MR",
+   "Vil du sikre at Luftforsvarets fly er klare for oppdrag?"
+  ]
+ },
+ "Helse og miljøkontrollører": {
+  "n": 2,
+  "omrade": {
+   "Kontor, HR og administrasjon": 2
+  },
+  "eks": [
+   "Regionalt verneombud",
+   "Vil du sette en ny standard for kvalitetsarbeidet i en dyrem"
+  ]
+ },
+ "Landskapsarkitekter": {
+  "n": 2,
+  "omrade": {
+   "Ingeniør og teknikk": 2
+  },
+  "eks": [
+   "Vil du lede og videreutvikle et sterkt landskapsmiljø i hjer",
+   "Ingeniør Park og lekeplassansvarlig"
+  ]
+ },
+ "Personalkontormedarbeidere": {
+  "n": 2,
+  "omrade": {
+   "Kontor, HR og administrasjon": 2
+  },
+  "eks": [
+   "Lillehammer videregående skole, avd. Nord - konsulent/kontor",
+   "HR- og servicemedarbeider"
+  ]
+ },
+ "Servicemedarbeidere (bensinstasjon)": {
+  "n": 2,
+  "omrade": {
+   "Salg og kundeservice": 2
+  },
+  "eks": [
+   "Helge-/og kveldsvakter/tillkalling søkes til Circle K Karasj",
+   "Vil du jobbe med oss på Esso Stjørdal?"
+  ]
+ },
+ "Sivilingeniører (geofag, petro-leumsteknologi, metallurgi mv.);": {
+  "n": 2,
+  "omrade": {
+   "Ingeniør og teknikk": 2
+  },
+  "eks": [
+   "Vil du bli en del av geofagmiljøet vårt i Trondheim?",
+   "Fagansvarleg BIM og informasjonsforvaltning"
+  ]
+ },
+ "Hjelpearbeidere i husdyrproduksjon": {
+  "n": 2,
+  "omrade": {
+   "Natur og miljø": 2
+  },
+  "eks": [
+   "Helgevakt/tilkallingsvakt",
+   "Hjelp i vårt hønseri."
+  ]
+ },
+ "Butikkavdelingssjefer": {
+  "n": 2,
+  "omrade": {
+   "Salg og kundeservice": 2
+  },
+  "eks": [
+   "KIWI Ullern Allé søker etter frukt- og grøntansvarlig heltid",
+   "Vikariat 80% med avdelings ansvar"
+  ]
+ },
+ "Kodere mv": {
+  "n": 2,
+  "omrade": {
+   "IT og utvikling": 1,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Kreativ med kode? Bli vår nye frontend-designer!",
+   "Vil du fortsette å kode og samtidig få mer ansvar for arkite"
+  ]
+ },
+ "Operatører innen metallurgiske prosessfag": {
+  "n": 2,
+  "omrade": {
+   "Ingeniør og teknikk": 2
+  },
+  "eks": [
+   "Produksjonsmedarbeider metall",
+   "Bli med på laget til ett fremtidsrettet smelteverk"
+  ]
+ },
+ "Rådgivere/forskere, samfunnsvitenskap": {
+  "n": 2,
+  "omrade": {
+   "Undervisning og barnehage": 1,
+   "Digitalisering og produkt": 1
+  },
+  "eks": [
+   "Prosjektmedarbeider",
+   "Vil du påvirke hvordan Norge møter EUs digitaliseringspoliti"
+  ]
+ },
+ "Kontor og økonomi / Organisasjonsarbeid og politikk": {
+  "n": 2,
+  "omrade": {
+   "Kontor, HR og administrasjon": 2
+  },
+  "eks": [
+   "Politisk sekretariat - Rådgiver",
+   "Rådgjevar politisk sekretariat og forvaltning"
+  ]
+ },
+ "Politikere": {
+  "n": 2,
+  "omrade": {
+   "Kontor, HR og administrasjon": 2
+  },
+  "eks": [
+   "Politisk sekretariat - Rådgiver",
+   "Rådgjevar politisk sekretariat og forvaltning"
+  ]
+ },
+ "Regissører": {
+  "n": 2,
+  "omrade": {
+   "Design, kultur og media": 2
+  },
+  "eks": [
+   "Teater i Glåmdal søker kreativ og engasjert produsent",
+   "Er du en erfaren regissør og manusansvarlig?"
+  ]
+ },
+ "Forfattere mv.": {
+  "n": 2,
+  "omrade": {
+   "Markedsføring og kommunikasjon": 1,
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Forlagsredaktør - Læremidler og skjønnlitteratur - Karasjok",
+   "Vil du trygge infrastrukturen i nord som bruforvalter!"
+  ]
+ },
+ "Salgskonsulenter innen IKT-produkter": {
+  "n": 2,
+  "omrade": {
+   "IT og utvikling": 2
+  },
+  "eks": [
+   "Manager IT Operational Support",
+   "ULSTEIN søkjer IT Manager"
+  ]
+ },
+ "Internett-teknikere": {
+  "n": 2,
+  "omrade": {
+   "IT og utvikling": 2
+  },
+  "eks": [
+   "Informasjonsarkitekt - det nye aksjeeigarregisteret",
+   "Vil du gjøre Statsbygg klar for KI?"
+  ]
+ },
+ "Tollere": {
+  "n": 2,
+  "omrade": {
+   "Sikkerhet og beredskap": 1,
+   "Digitalisering og produkt": 1
+  },
+  "eks": [
+   "Tollinspektør",
+   "Motiveres du av å bidra i utvikling av digitale løsninger fo"
+  ]
+ },
+ "Menige": {
+  "n": 2,
+  "omrade": {
+   "Sikkerhet og beredskap": 1,
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Førstegangstjenesten er over. Er du klar for neste oppdrag?",
+   "Sanitetsregimentets operasjonssenter søker etter befal"
+  ]
+ },
+ "Arbeidsledere for kontorpersonell": {
+  "n": 2,
+  "omrade": {
+   "Konsulent og rådgivning": 2
+  },
+  "eks": [
+   "Office Coordinator",
+   "Leder for Utbyggingskontoret"
+  ]
+ },
+ "Rådgivere/forskere, humanistiske fag": {
+  "n": 2,
+  "omrade": {
+   "Undervisning og barnehage": 1,
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Feltarkeologer",
+   "Prosjektmedarbeider for Den digitale olavskilden og Forsknin"
+  ]
+ },
+ "Kultur og kreative yrker / Andre yrker innen estetiske fag": {
+  "n": 2,
+  "omrade": {
+   "Kontor, HR og administrasjon": 1,
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Utstillingstekniker - Vikingtidsmuseet",
+   "Kulturhustekniker"
+  ]
+ },
+ "Andre yrker innen estetiske fag": {
+  "n": 2,
+  "omrade": {
+   "Kontor, HR og administrasjon": 1,
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Utstillingstekniker - Vikingtidsmuseet",
+   "Kulturhustekniker"
+  ]
+ },
+ "Andre yrker innen offentlig forvaltning": {
+  "n": 2,
+  "omrade": {
+   "Kontor, HR og administrasjon": 2
+  },
+  "eks": [
+   "Trives du med varierte dager mellom system og drift? Vi søke",
+   "Vil du bli vår nye rådgiver i veiledningstjenesten?"
+  ]
+ },
+ "PR- og informasjonssjefer": {
+  "n": 2,
+  "omrade": {
+   "Markedsføring og kommunikasjon": 2
+  },
+  "eks": [
+   "Markeds- og kommunikasjonskoordinator",
+   "Vil du være med å synliggjøre Kirkens Bymisjons arbeid i Tro"
+  ]
+ },
+ "Billettselgere": {
+  "n": 1,
+  "omrade": {
+   "Salg og kundeservice": 1
+  },
+  "eks": [
+   "Aktiv og fleksibel jobb med kundeservice og ansvar"
+  ]
+ },
+ "Trykkere": {
+  "n": 1,
+  "omrade": {
+   "Design, kultur og media": 1
+  },
+  "eks": [
+   "Vi ansetter i produksjon og montering"
+  ]
+ },
+ "Intervjuere": {
+  "n": 1,
+  "omrade": {
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Alderskontrollør - Fleksibel arbeidstid - Trondheim"
+  ]
+ },
+ "Fiskere": {
+  "n": 1,
+  "omrade": {
+   "Natur og miljø": 1
+  },
+  "eks": [
+   "Fisker"
+  ]
+ },
+ "Jordbruks- skogbruksmaskinførere": {
+  "n": 1,
+  "omrade": {
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Traktorsjåfører til brøyting og strøing søkes"
+  ]
+ },
+ "Dørselgere": {
+  "n": 1,
+  "omrade": {
+   "Salg og kundeservice": 1
+  },
+  "eks": [
+   "Verver"
+  ]
+ },
+ "Operatører innen produksjon av gummiprodukter": {
+  "n": 1,
+  "omrade": {
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Produksjonsmedarbeider søkes til en gummivarefabrikk"
+  ]
+ },
+ "Tannpleiere": {
+  "n": 1,
+  "omrade": {
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "Tannlegar og tannpleiarar"
+  ]
+ },
+ "Håndverkere / Skredder": {
+  "n": 1,
+  "omrade": {
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Bunadstilvirker / skredder"
+  ]
+ },
+ "Skreddere, buntmakere mv.": {
+  "n": 1,
+  "omrade": {
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Bunadstilvirker / skredder"
+  ]
+ },
+ "Flygeledere": {
+  "n": 1,
+  "omrade": {
+   "Logistikk og transport": 1
+  },
+  "eks": [
+   "Assistant Flight Operation Manager og Flight Engineer"
+  ]
+ },
+ "Riggere og spleisere": {
+  "n": 1,
+  "omrade": {
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Riggarbeider søkes til langsiktig oppdrag i Innlandet"
+  ]
+ },
+ "Husholdere": {
+  "n": 1,
+  "omrade": {
+   "Service, mat og reiseliv": 1
+  },
+  "eks": [
+   "Husholder i virksomhet"
+  ]
+ },
+ "Plante- og husdyrprodusenter (kombinasjonsbruk": {
+  "n": 1,
+  "omrade": {
+   "Natur og miljø": 1
+  },
+  "eks": [
+   "Landbruksvikar 100% stilling"
+  ]
+ },
+ "Medhjelper": {
+  "n": 1,
+  "omrade": {
+   "Service, mat og reiseliv": 1
+  },
+  "eks": [
+   "Medhjelper hos Svai Sauna"
+  ]
+ },
+ "Ledere av sosialomsorg": {
+  "n": 1,
+  "omrade": {
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "Vil du lede utviklingen av helse- og mestringsområdet i Midt"
+  ]
+ },
+ "Uoppgitt/ ikke identifiserbare / Ikke identifiserbare": {
+  "n": 1,
+  "omrade": {
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Fast medlem og varamedlemmer i steriliseringsnemnda"
+  ]
+ },
+ "Uoppgitt / yrker som ikke kan identifiseres": {
+  "n": 1,
+  "omrade": {
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Fast medlem og varamedlemmer i steriliseringsnemnda"
+  ]
+ },
+ "Bibliotekassistenter": {
+  "n": 1,
+  "omrade": {
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "50% stilling som bibliotekmedarbeidar / konsulent ved Ullens"
+  ]
+ },
+ "Møbelsnekkere": {
+  "n": 1,
+  "omrade": {
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Vi søker dyktige møbelmontører i Oslo / Skilled furniture as"
+  ]
+ },
+ "Prosessoperatører (oppredning)": {
+  "n": 1,
+  "omrade": {
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Maskinfører"
+  ]
+ },
+ "Flygere mv.": {
+  "n": 1,
+  "omrade": {
+   "Logistikk og transport": 1
+  },
+  "eks": [
+   "Bli luftambulansepilot! Søk i dag og bli en del av teamet so"
+  ]
+ },
+ "Demonstrasjonsselgere": {
+  "n": 1,
+  "omrade": {
+   "Salg og kundeservice": 1
+  },
+  "eks": [
+   "Retail24 søker medarbeider til butikkarbeid og produktdemons"
+  ]
+ },
+ "Kontrolloperatører ved forbrennings- kjøle- og vannrenseanlegg mv.": {
+  "n": 1,
+  "omrade": {
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Driftsoperatør transportsystem avløp  - vikariat"
+  ]
+ },
+ "Andre personlige tjenesteytere": {
+  "n": 1,
+  "omrade": {
+   "Service, mat og reiseliv": 1
+  },
+  "eks": [
+   "Kongesommerjobb"
+  ]
+ },
+ "Operatører innen tekstilproduksjon mv.": {
+  "n": 1,
+  "omrade": {
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Sport Outlet søker etter  Produktutvikler og mønsterkonstruk"
+  ]
+ },
+ "Egg- og fjærfeprodusenter": {
+  "n": 1,
+  "omrade": {
+   "Natur og miljø": 1
+  },
+  "eks": [
+   "Vi søker produksjonsmedarbeidere til Ytterøykylling"
+  ]
+ },
+ "Fyrkjele- og turbinoperatør": {
+  "n": 1,
+  "omrade": {
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Vil du bidra til sikker drift av kritisk infrastruktur og et"
+  ]
+ },
+ "Kontrolloperatører ved forbrennings-, kjøle- og vannrenseanlegg mv.": {
+  "n": 1,
+  "omrade": {
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Bassengtekniker"
+  ]
+ },
+ "Operatører innen glass- og keramisk produksjon": {
+  "n": 1,
+  "omrade": {
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Vil du jobbe i støperiet hos Bergen Engines?"
+  ]
+ },
+ "Hotellsjefer": {
+  "n": 1,
+  "omrade": {
+   "Service, mat og reiseliv": 1
+  },
+  "eks": [
+   "Hotel Manager"
+  ]
+ },
+ "Desinfeksjonsarbeidere og skadedyrbekjempere": {
+  "n": 1,
+  "omrade": {
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Skadedyrbekjemper (LØTEN/innlandet) – variert feltjobb og st"
+  ]
+ },
+ "Yrkesdykkere": {
+  "n": 1,
+  "omrade": {
+   "Helse og omsorg": 1
+  },
+  "eks": [
+   "Beredskapspersonell til Trykkammeret ved UNN Tromsø – kammer"
+  ]
+ },
+ "Advokatsekretær": {
+  "n": 1,
+  "omrade": {
+   "Jus": 1
+  },
+  "eks": [
+   "Legal Secretary"
+  ]
+ },
+ "Møbeltapetserere mv.": {
+  "n": 1,
+  "omrade": {
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Bil, båt, MC salmaker ønskes"
+  ]
+ },
+ "Operatører innen plastprodukter": {
+  "n": 1,
+  "omrade": {
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Er du god på additiv tilvirkning og vil styrke Norges forsva"
+  ]
+ },
+ "Fangstfolk": {
+  "n": 1,
+  "omrade": {
+   "Natur og miljø": 1
+  },
+  "eks": [
+   "Viltvakt/fallviltjeger - kommunal forvaltning"
+  ]
+ },
+ "Ledere av forsikring og finansvirksomhet": {
+  "n": 1,
+  "omrade": {
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Vil du lede et sterkt lag og bidra til videre vekst i næring"
+  ]
+ },
+ "Operatører innen produksjon av fotofilm og -papir mv.": {
+  "n": 1,
+  "omrade": {
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "NRK søker fotoredigerer i Tromsø"
+  ]
+ },
+ "Kontrolloperatører innen kjemisk prosessindustri": {
+  "n": 1,
+  "omrade": {
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Midlertidige operatører i produksjon"
+  ]
+ },
+ "Sivilingeniører (telekommunikasjon);": {
+  "n": 1,
+  "omrade": {
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "GRC - Rådgiver"
+  ]
+ },
+ "Inkassomedarbeidere mv.": {
+  "n": 1,
+  "omrade": {
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Kundebehandler"
+  ]
+ },
+ "Industri og produksjon / Jern og metall": {
+  "n": 1,
+  "omrade": {
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Ferievikarer sommeren 2027"
+  ]
+ },
+ "Forsikrings- og finansmedarbeidere": {
+  "n": 1,
+  "omrade": {
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Små avstander – Store bidrag!"
+  ]
+ },
+ "Bergfagarbeidere": {
+  "n": 1,
+  "omrade": {
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Vikariat som operatør"
+  ]
+ },
+ "Flyverter, båtverter mv.": {
+  "n": 1,
+  "omrade": {
+   "Service, mat og reiseliv": 1
+  },
+  "eks": [
+   "Sunclass Airlines søker Cabin Crew til Oslo Lufthavn"
+  ]
+ },
+ "Lokomotiv- og T-baneførere": {
+  "n": 1,
+  "omrade": {
+   "Logistikk og transport": 1
+  },
+  "eks": [
+   "Lokomotivførere, Trondheim"
+  ]
+ },
+ "Befal med sersjant grad": {
+  "n": 1,
+  "omrade": {
+   "Sikkerhet og beredskap": 1
+  },
+  "eks": [
+   "Troppssersjant sambandstroppen"
+  ]
+ },
+ "Pakke-, tappe- og etikettmaskinoperatører": {
+  "n": 1,
+  "omrade": {
+   "Ingeniør og teknikk": 1
+  },
+  "eks": [
+   "Vil du jobbe med samfunnsviktig produksjonsarbeid?"
+  ]
+ },
+ "Servicemedarbeidere (bensinstasjon);": {
+  "n": 1,
+  "omrade": {
+   "Service, mat og reiseliv": 1
+  },
+  "eks": [
+   "Service Assistant søkes til ledende aktør innen bilbransjen!"
+  ]
+ },
+ "Andre IKT-lærere": {
+  "n": 1,
+  "omrade": {
+   "IT og utvikling": 1
+  },
+  "eks": [
+   "Vil du være med å utdanne Forsvarets neste generasjon teknol"
+  ]
+ },
+ "Kundebehandlere, bank og postkontor": {
+  "n": 1,
+  "omrade": {
+   "Digitalisering og produkt": 1
+  },
+  "eks": [
+   "Sparebank 1 Sogn og Fjordane søker trainee: Forretningsutvik"
+  ]
+ },
+ "Produkttestere (ikke matprodukter);": {
+  "n": 1,
+  "omrade": {
+   "Håndverk, bygg og industri": 1
+  },
+  "eks": [
+   "Sommervikariat Elektronisk kontroll (EK) - Agder friomsorgsk"
+  ]
+ },
+ "Tekniske konservatorer": {
+  "n": 1,
+  "omrade": {
+   "Kontor, HR og administrasjon": 1
+  },
+  "eks": [
+   "Utstillingstekniker - Vikingtidsmuseet"
+  ]
+ },
+ "Bioteknikere (ikke-medisinske laboratorier)": {
+  "n": 1,
+  "omrade": {
+   "Økonomi og finans": 1
+  },
+  "eks": [
+   "Statistician/Bioinformatician"
+  ]
+ },
+ "Andre utøvende kunstneriske yrker": {
+  "n": 1,
+  "omrade": {
+   "Design, kultur og media": 1
+  },
+  "eks": [
+   "Fun Pub søker karaoke vert"
+  ]
+ }
+}

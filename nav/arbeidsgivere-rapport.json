@@ -1,0 +1,437 @@
+[
+ {
+  "navn": "ABG Sundal Collier",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 3,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8883571\",\"tittel\":\"Senior Group Controller\",\"sted\":\"Oslo, Norway\",\"lenke\":\"https://abgsc.teamtailor.com/jobs/8883571-senior-group-controller\",\"publisert\":\"2026-12-14\"}"
+ },
+ {
+  "navn": "Accenture",
+  "type": "workday",
+  "status": "ok",
+  "antall": 61,
+  "student": 2,
+  "utenNorge": 59,
+  "eksempel": "{\"id\":\"Data-Engineer-Intern_R00329471\",\"tittel\":\"Data Engineer Intern\",\"sted\":\"Prague\",\"lenke\":\"https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Prague/Data-Engineer-Intern_R00329471\",\"publisert\":\"2026-12-11\"}"
+ },
+ {
+  "navn": "Advisense",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "Aker BP",
+  "type": "teamtailor",
+  "status": "feil: svarte -1",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "Apotek 1",
+  "type": "teamtailor",
+  "status": "feil: svarte -1",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "Avo Consulting",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 4,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8724472\",\"tittel\":\"Medarbeider innen salg og møtebooking (deltid)\",\"sted\":\"Oslo, Norway\",\"lenke\":\"https://karriere.avoconsulting.no/jobs/8724472-medarbeider-innen-salg-og-motebooking-deltid\",\"publisert\":\"2026-11-13\"}"
+ },
+ {
+  "navn": "BDO",
+  "type": "teamtailor",
+  "status": "feil: svarte -1",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "Bekk",
+  "type": "lever",
+  "status": "ok",
+  "antall": 12,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"9b001865-7ce1-4efb-a55a-9bb4e88814ad\",\"tittel\":\"Åpen søknad\",\"sted\":\"Oslo, NO\",\"lenke\":\"https://jobs.lever.co/bekk/9b001865-7ce1-4efb-a55a-9bb4e88814ad\",\"publisert\":\"2019-03-13\"}"
+ },
+ {
+  "navn": "Cleanworld",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 1,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"7942598\",\"tittel\":\"Biomethane Broker · Madrid\",\"sted\":\"Madrid, Spain\",\"lenke\":\"https://cleanworld.teamtailor.com/jobs/7942598-biomethane-broker-madrid\",\"publisert\":\"2026-06-19\"}"
+ },
+ {
+  "navn": "Cognite",
+  "type": "greenhouse",
+  "status": "ok",
+  "antall": 62,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"5078023101\",\"tittel\":\"Americas Controller\",\"sted\":\"USA (Phoenix)\",\"lenke\":\"https://job-boards.eu.greenhouse.io/cognite/jobs/5078023101\",\"publisert\":\"2026-12-21\"}"
+ },
+ {
+  "navn": "Computas",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 7,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"2077887\",\"tittel\":\"Java/Kotlin-utvikler\",\"sted\":\"Oslo, Norway\",\"lenke\":\"https://careersno.computas.com/jobs/2077887-java-kotlin-utvikler\",\"publisert\":\"2022-09-21\"}"
+ },
+ {
+  "navn": "DNB",
+  "type": "rmk",
+  "status": "ok",
+  "antall": 10,
+  "student": 4,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"1411185233\",\"tittel\":\"Eiendomsmegler og eiendomsmeglerfullmektig - DNB Eiendom\",\"sted\":\"Hele landet\",\"lenke\":\"https://jobb.dnb.no/job/Hele-landet-Eiendomsmegler-og-eiendomsmeglerfullmektig-DNB-Eiendom-0190/1411185233/\",\"publisert\":\"\"}"
+ },
+ {
+  "navn": "Equinor",
+  "type": "workday",
+  "status": "ok",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "Explore Equity",
+  "type": "teamtailor",
+  "status": "feil: svarte -1",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "EY",
+  "type": "rmk",
+  "status": "ok",
+  "antall": 400,
+  "student": 0,
+  "utenNorge": 6,
+  "eksempel": "{\"id\":\"1443009233\",\"tittel\":\"People Advisory Services - Mobility - Senior\",\"sted\":\"Chicago\",\"lenke\":\"https://careers.ey.com/ey/job/Chicago-People-Advisory-Services-Mobility-Senior-IL-60606/1443009233/\",\"publisert\":\"\"}"
+ },
+ {
+  "navn": "Fjordkraft",
+  "type": "teamtailor",
+  "status": "feil: svarte -1",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "Flowcase",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "Fremtind",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 9,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8925415\",\"tittel\":\"Sjefsaktuar\",\"sted\":\"Oslo, Norway\",\"lenke\":\"https://fremtind.teamtailor.com/jobs/8925415-sjefsaktuar\",\"publisert\":\"2026-12-21\"}"
+ },
+ {
+  "navn": "Gjensidige",
+  "type": "rmk",
+  "status": "ok",
+  "antall": 28,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"1468918633\",\"tittel\":\"Jurister (vikariat)\",\"sted\":\"OSLO\",\"lenke\":\"https://jobs.gjensidige.com/job/OSLO-Jurister-%28vikariat%29-0191/1468918633/\",\"publisert\":\"\"}"
+ },
+ {
+  "navn": "Hafslund",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 8,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8897871\",\"tittel\":\"Prosjektrådgiver – prosjektstøtte og gjennomføring\",\"sted\":\"Lillehammer, Oslo, Norway, Norway\",\"lenke\":\"https://karriere.hafslund.no/jobs/8897871-prosjektradgiver-prosjektstotte-og-gjennomforing\",\"publisert\":\"2026-12-16\"}"
+ },
+ {
+  "navn": "Hydro",
+  "type": "rmk",
+  "status": "ok",
+  "antall": 291,
+  "student": 2,
+  "utenNorge": 6,
+  "eksempel": "{\"id\":\"1452690033\",\"tittel\":\"Customer Technical Support, Senior Engineer\",\"sted\":\"Rosemont\",\"lenke\":\"https://jobs.hydro.com/Hydro-Office/job/Rosemont-Customer-Technical-Support%2C-Senior-Engineer-IL-60018/1452690033/\",\"publisert\":\"\"}"
+ },
+ {
+  "navn": "If",
+  "type": "workday",
+  "status": "ok",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "Implement Consulting Group",
+  "type": "teamtailor",
+  "status": "feil: svarte -1",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "Itera",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 8,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8673923\",\"tittel\":\"Vil du forme Data & AI-satsingen vår som Data Scientist?\",\"sted\":\"Oslo, Norway\",\"lenke\":\"https://careers-no.itera.com/jobs/8673923-vil-du-forme-data-ai-satsingen-var-som-data-scientist\",\"publisert\":\"2026-11-05\"}"
+ },
+ {
+  "navn": "Kantega",
+  "type": "recruitee",
+  "status": "ok",
+  "antall": 5,
+  "student": 1,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"2825414\",\"tittel\":\"Dataarkitekt som fortsatt koder\",\"sted\":\"Trondheim, Norway\",\"lenke\":\"https://jobb.kantega.no/o/dataarkitekt-som-fortsatt-koder\",\"publisert\":\"2026-11-13\",\"frist\":\"\"}"
+ },
+ {
+  "navn": "KLP",
+  "type": "rmk",
+  "status": "ok",
+  "antall": 10,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"1381978355\",\"tittel\":\"Service Manager- produksjon og leverandøroppfølging\",\"sted\":\"Oslo\",\"lenke\":\"https://jobb.klp.no/job/Oslo-Service-Manager-produksjon-og-leverand%C3%B8roppf%C3%B8lging/1381978355/\",\"publisert\":\"\"}"
+ },
+ {
+  "navn": "Knowit",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 15,
+  "student": 1,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"5694250\",\"tittel\":\"Senior utvikler\",\"sted\":\"Bergen, Norway\",\"lenke\":\"https://careernorway.knowit.no/jobs/5694250-senior-utvikler\",\"publisert\":\"2025-03-18\"}"
+ },
+ {
+  "navn": "Kongsberg Digital",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 6,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8830793\",\"tittel\":\"Solution Architect - Technical Sales\",\"sted\":\"Houston, United States\",\"lenke\":\"https://careers.falkor.com/jobs/8830793-solution-architect-technical-sales\",\"publisert\":\"2026-12-02\"}"
+ },
+ {
+  "navn": "Netlight",
+  "type": "lever",
+  "status": "ok",
+  "antall": 42,
+  "student": 0,
+  "utenNorge": 8,
+  "eksempel": "{\"id\":\"607ab08c-7e36-4614-9aa1-7a12f97a38c2\",\"tittel\":\"Accounting Associate (Accounts payable)\",\"sted\":\"Munich, DE\",\"lenke\":\"https://jobs.lever.co/netlight/607ab08c-7e36-4614-9aa1-7a12f97a38c2\",\"publisert\":\"2026-12-23\"}"
+ },
+ {
+  "navn": "Nofence",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 9,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8916798\",\"tittel\":\"Supply Chain Planning Senior Manager\",\"sted\":\"Oslo, Norway\",\"lenke\":\"https://nofence.teamtailor.com/jobs/8916798-supply-chain-planning-senior-manager\",\"publisert\":\"2026-12-21\"}"
+ },
+ {
+  "navn": "Nordea",
+  "type": "rmk",
+  "status": "ok",
+  "antall": 202,
+  "student": 0,
+  "utenNorge": 6,
+  "eksempel": "{\"id\":\"1452452833\",\"tittel\":\"Senior DevOps Engineer, Application Management - Securities Finance Trading Technology team\",\"sted\":\"Gdańsk\",\"lenke\":\"https://careers.nordea.com/job/Gda%C5%84sk-Senior-DevOps-Engineer%2C-Application-Management-Securities-Finance-Trading-Technology-team-80-309/1452452833/\",\"publisert\":\"\"}"
+ },
+ {
+  "navn": "Nordic Semiconductor",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 41,
+  "student": 2,
+  "utenNorge": 4,
+  "eksempel": "{\"id\":\"8839722\",\"tittel\":\"Principal Full Stack Engineer, TypeScript/Python Oslo, Norway\",\"sted\":\"Oslo, Norway\",\"lenke\":\"https://careers.nordicsemi.com/jobs/8839722-principal-full-stack-engineer-typescript-python-oslo-norway\",\"publisert\":\"2026-12-03\"}"
+ },
+ {
+  "navn": "NorgesGruppen",
+  "type": "teamtailor",
+  "status": "feil: svarte -1",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "PwC",
+  "type": "workday",
+  "status": "ok",
+  "antall": 17,
+  "student": 0,
+  "utenNorge": 17,
+  "eksempel": "{\"id\":\"Enterprise-Risk-Management---Associate---Milano--OTS-_766454WD\",\"tittel\":\"Enterprise Risk Management - Intern - Milano [OTS]\",\"sted\":\"Milan\",\"lenke\":\"https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Milan/Enterprise-Risk-Management---Associate---Milano--OTS-_766454WD\",\"publisert\":\"2026-12-23\"}"
+ },
+ {
+  "navn": "Rema 1000",
+  "type": "teamtailor",
+  "status": "feil: svarte -1",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "Schibsted",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 32,
+  "student": 3,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8934407\",\"tittel\":\"Vikarier och inhoppare sökes till Aftonbladet våren och sommaren 2027\",\"sted\":\"Stockholm, Sweden\",\"lenke\":\"https://aftonbladet.teamtailor.com/jobs/8934407-vikarier-och-inhoppare-sokes-till-aftonbladet-varen-och-sommaren-2027\",\"publisert\":\"2026-12-22\"}"
+ },
+ {
+  "navn": "SpareBank 1",
+  "type": "hrmanager",
+  "status": "ok",
+  "antall": 18,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "felt: CustomerAlias,CustomerName,TransactionStatus,AdvertisementUrl,AdvertisementUrlSecure,Advertisements,ApplicationDue,ApplicationFormUrl,ApplicationFormUrlSecure,Created,CustomList1,CustomList10MultiSelection,CustomList10TreeMultiSelection,CustomList11MultiSelection,CustomList11TreeMultiSelection,CustomList12MultiSelection,CustomList12TreeMultiSelection,CustomList13MultiSelection,CustomList13TreeMultiSelection,CustomList14MultiSelection,CustomList14TreeMultiSelection,CustomList15MultiSelection,CustomList15TreeMultiSelection,CustomList1MultiSelection,CustomList1Tree,CustomList1TreeMultiSelection,CustomList2,CustomList2MultiSelection,CustomList2Tree,CustomList2TreeMultiSelection,CustomList3,CustomList3MultiSelection,CustomList3Tree,CustomList3TreeMultiSelection,CustomList4MultiSelection,CustomList4TreeMultiSelection,CustomList5MultiSelection,CustomList5TreeMultiSelection,CustomList6MultiSelection,CustomList6TreeMultiSelection,CustomList7MultiSelection,CustomList7TreeMultiSelection,CustomList8MultiSelection,CustomList8TreeMultiSelection,CustomList9MultiSelection,CustomList9TreeMultiSelection,CustomText1,CustomText10,CustomText11,CustomText12,CustomText13,CustomText14,CustomText15,CustomText2,CustomText3,CustomText4,CustomText5,CustomText6,CustomText7,CustomText8,CustomText9,Department,DepartmentNamePlainText,DepartmentTree,Id,Languages,LastUpdated,Name,PositionCategory,PositionCategoryMultiSelection,PositionCategoryTree,PositionCategoryTreeMultiSelection,PositionLocation,PositionLocationMultiSelection,PositionLocationTree,PositionLocationTreeMultiSelection,PositionLogo,PositionType,ProjectAdministratorId,ProjectLeader,ProjectLeaderEmail,ProjectLeaderFirstName,ProjectLeaderId,ProjectLeaderLastName,ProjectParticipants,ProjectType,Published,ShortDescription,ShowApplyButton,StartDate,StartDateASAP,Users,WorkHours,WorkPlace,WorkPlaceCoordinates | {\"CustomerAlias\":\"Sparebank1\",\"CustomerName\":\"Sparebank 1\",\"TransactionStatus\":{\"Description\":\"The operation completed successfully.\",\"StatusCode\":0},\"AdvertisementUrl\":\"https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1889&ProjectId=149277&DepartmentId=19320&MediaId=5\",\"AdvertisementUrlSecure\":\"https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1889&ProjectId=149277&DepartmentId=19320&MediaId=5\",\"Advertisements\":[{\"Content\":\"<p><strong>Vil du jobbe med noen av bankens største og mest spennende kunder innen en av Norges viktigste eksportnæringer?</strong></p>\\r\\n\\r\\n<p><em>SpareBank 1 Sør-Norge er en av landets største sparebanker, med ambisjoner om lønnsom vekst og sterke kunderelasjoner.</em></p>\\r\\n\\r\\n<p><em>Sjømat er en del av Konsernkunder, bankens spesialistmiljø for større og komplekse bedriftskunder, med fagmiljøer i Oslo, Stavanger og Bergen. Konsernkunder bestå"
+ },
+ {
+  "navn": "Squeeze",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 11,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8854136\",\"tittel\":\"Massage Therapist - Bryn Senter & Tveita Senter\",\"sted\":\"Oslo, Oslo, Norway, Norway\",\"lenke\":\"https://squeeze.teamtailor.com/jobs/8854136-massage-therapist-bryn-senter-tveita-senter\",\"publisert\":\"2026-12-08\"}"
+ },
+ {
+  "navn": "Storebrand",
+  "type": "workday",
+  "status": "ok",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "Telenor",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 5,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8890446\",\"tittel\":\"Compliance Manager\",\"sted\":\"Fornebu, Norway\",\"lenke\":\"https://careers.telenor.no/jobs/8890446-compliance-manager\",\"publisert\":\"2026-12-15\"}"
+ },
+ {
+  "navn": "Thommessen",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 7,
+  "student": 2,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8815415\",\"tittel\":\"Offentlige anskaffelser | Advokat\",\"sted\":\"Bergen, Norway\",\"lenke\":\"https://thommessen.teamtailor.com/jobs/8815415-offentlige-anskaffelser-advokat\",\"publisert\":\"2026-11-30\"}"
+ },
+ {
+  "navn": "Tibber",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 8,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8940742\",\"tittel\":\"Backend Engineer, Retail Trading\",\"sted\":\"Stockholm, Sweden\",\"lenke\":\"https://jobs.tibber.com/jobs/8940742-backend-engineer-retail-trading\",\"publisert\":\"2026-12-23\"}"
+ },
+ {
+  "navn": "Tise",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "twoday",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 7,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8779192\",\"tittel\":\"Senior Digital Advisor\",\"sted\":\"Oslo, Norway\",\"lenke\":\"https://twodaynorway.teamtailor.com/jobs/8779192-senior-digital-advisor\",\"publisert\":\"2026-11-23\"}"
+ },
+ {
+  "navn": "Variant",
+  "type": "recruitee",
+  "status": "ok",
+  "antall": 17,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"2888235\",\"tittel\":\"Salgsleder (CCO) i Variant Bergen\",\"sted\":\"Bergen, Norway\",\"lenke\":\"https://jobs.variant.no/o/salgsleder-cco-i-variant-bergen\",\"publisert\":\"2026-12-23\",\"frist\":\"\"}"
+ },
+ {
+  "navn": "Veidekke",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 39,
+  "student": 15,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8918588\",\"tittel\":\"Asfalt Sigerfjord\",\"sted\":\"Sortland, Norway\",\"lenke\":\"https://jobb.veidekke.com/jobs/8918588-asfalt-sigerfjord\",\"publisert\":\"2026-12-21\"}"
+ },
+ {
+  "navn": "Vipps MobilePay",
+  "type": "teamtailor",
+  "status": "feil: svarte -1",
+  "antall": 0,
+  "student": 0,
+  "utenNorge": 0
+ },
+ {
+  "navn": "Volue",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 18,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8862336\",\"tittel\":\"Senior Business Analyst\",\"sted\":\"Stockton-on-Tees, United Kingdom\",\"lenke\":\"https://volue.teamtailor.com/jobs/8862336-senior-business-analyst\",\"publisert\":\"2026-12-09\"}"
+ },
+ {
+  "navn": "Webstep",
+  "type": "teamtailor",
+  "status": "ok",
+  "antall": 15,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"8878910\",\"tittel\":\"Selger med konsulentansvar\",\"sted\":\"Trondheim, Norway\",\"lenke\":\"https://karriere.webstep.no/jobs/8878910-selger-med-konsulentansvar\",\"publisert\":\"2026-12-14\"}"
+ },
+ {
+  "navn": "Yara",
+  "type": "rmk",
+  "status": "ok",
+  "antall": 101,
+  "student": 0,
+  "utenNorge": 0,
+  "eksempel": "{\"id\":\"1410066233\",\"tittel\":\"Maintenance Technician\",\"sted\":\"Barranca\",\"lenke\":\"https://jobs.yara.com/job/Barranca-Maintenance-Technician/1410066233/\",\"publisert\":\"\"}"
+ }
+]
